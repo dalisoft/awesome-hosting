@@ -360,6 +360,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Featherless](https://featherless.ai)                       | [Lite](https://featherless.ai/#pricing) (10 \$/m)                      |             |      |             |
 | [clore][clore-ref]                                          | [Pricing][clore-ref] (1.2 \$/day)                                      | No          |      |             |
 | [Lightning](https://lightning.ai)                           | [Pricing](https://lightning.ai/pricing) (50 \$/m)                      | No          | Yes  |             |
+| [OctaSpace](https://octa.space)                             | [Pricing](https://console.octa.space/marketplace/compute) (0.12 \$/h)  | No          |      |             |
 | [VastAI][vastai-ref]                                        | [Pricing](https://vast.ai/pricing) (0.15 \$/h)                         | No          |      |             |
 | [Lium](https://lium.io/?utm_source=awesome-hosting)         | [Pricing](https://lium.io/pricing) (0.16 \$/h)                         | No          |      |             |
 | [Salad](https://salad.com)                                  | [Pricing](https://salad.com/pricing) (0.2 \$/h)                        | No          |      |             |
