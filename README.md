@@ -549,6 +549,7 @@ while executes with Build (cheap) model.
 | [Lantern Works](https://thelanternworks.com)         | GPU  | 25        |
 | [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
 | [NodeRings](https://noderings.com)                   | VPS  | -         |
+| [Oracle Price Watch](https://oracle.hostpilote.com)  | VPS/VPN/licenses price tracker, dated reads | 33+ |
 | [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
 | [Serverhunter](https://www.serverhunter.com)         | VPS  | 900+      |
 | [serverlist.dev](https://serverlist.dev)             | All  | 44        |
