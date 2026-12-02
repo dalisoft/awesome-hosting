@@ -247,7 +247,6 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [RackNerd][racknerd-ref]                          | [See pricing](https://www.racknerd.com/kvm-vps) (1.92 \$/m)                   | No                 | No                    |                  |
 | [BuyVM](https://buyvm.net)                        | [Slice 512](https://buyvm.net/kvm-dedicated-server-slices) (2 \$/m)           | No                 | No                    |                  |
 | [IONOS](https://ionos.com)                        | [See plans](https://ionos.com/hosting/vps) (2 \$/m)                           | No                 | No                    |                  |
-| [Apidly Cloud](https://apidly.com)                          | [Pricing](https://apidly.com/pricing) (0.41 \$/h)                      | No          |      |             |
 | [VDSina][vdsina-ref]                              | Standard (2.1 \$/m)                                                           | No                 | No                    |                  |
 | [VScale](https://www.vscale.io)                   | [See pricing](https://vscale.io/cloud/instances/order) (~2.15 \$/m)           | No                 |                       |                  |
 | [beget](https://beget.com)                        | [Pricing](https://beget.com/en/vps) (€ 2.09/m)                                |                    |                       |                  |
@@ -374,6 +373,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [CloudTTK](https://cloud.ttk.ru)                            | [Pricing](https://cloud.ttk.ru/computing) (0.38 \$/h)                  | No          |      |             |
 | [dCompute](https://dcompute.cloud)                          | [Pricing](https://dcompute.cloud) (0.38 \$/h)                          |             |      |             |
 | [CloudRift](https://www.cloudrift.ai)                       | [Pricing](https://www.cloudrift.ai/pricing) (0.39 \$/h)                |             |      |             |
+| [Apidly Cloud](https://apidly.com)                          | [Pricing](https://apidly.com/pricing) (0.41 \$/h)                      | No          |      |             |
 | [VDSina][vdsina-ref]                                        | L4 (0.43 \$/h)                                                         | No          |      |             |
 | [Jarvislabs](https://jarvislabs.ai)                         | [Pricing](https://jarvislabs.ai/pricing) (0.44 \$/h)                   | No          |      |             |
 | [Valdi](https://valdi.ai)                                   | [Pricing](https://valdi.ai) (0.45 \$/h)                                | No          |      |             |
