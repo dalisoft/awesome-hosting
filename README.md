@@ -539,6 +539,7 @@ while executes with Build (cheap) model.
 | [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
 | [Cloudorado](https://www.cloudorado.com) ⚠️          | VPS  | -         |
 | [CompareVPS](https://www.comparevps.com)             | VPS  | 4+        |
+| [ComparisonHost](https://www.comparisonhost.com)     | All  | 55        |
 | [FindHost](https://www.findhost.app)                 | All  | 218       |
 | [Free LLM API Hub](https://freellmapihub.com)        | LLM  | 60+       |
 | [GetDeploying](https://getdeploying.com)             | All  | 10+       |
