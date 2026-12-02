@@ -361,6 +361,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Featherless](https://featherless.ai)                       | [Lite](https://featherless.ai/#pricing) (10 \$/m)                      |             |      |             |
 | [clore][clore-ref]                                          | [Pricing][clore-ref] (1.2 \$/day)                                      | No          |      |             |
 | [Lightning](https://lightning.ai)                           | [Pricing](https://lightning.ai/pricing) (50 \$/m)                      | No          | Yes  |             |
+| [OctaSpace](https://octa.space)                             | [Pricing](https://console.octa.space/marketplace/compute) (0.12 \$/h)  | No          |      |             |
 | [VastAI][vastai-ref]                                        | [Pricing](https://vast.ai/pricing) (0.15 \$/h)                         | No          |      |             |
 | [Lium](https://lium.io/?utm_source=awesome-hosting)         | [Pricing](https://lium.io/pricing) (0.16 \$/h)                         | No          |      |             |
 | [Salad](https://salad.com)                                  | [Pricing](https://salad.com/pricing) (0.2 \$/h)                        | No          |      |             |
@@ -374,6 +375,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [CloudTTK](https://cloud.ttk.ru)                            | [Pricing](https://cloud.ttk.ru/computing) (0.38 \$/h)                  | No          |      |             |
 | [dCompute](https://dcompute.cloud)                          | [Pricing](https://dcompute.cloud) (0.38 \$/h)                          |             |      |             |
 | [CloudRift](https://www.cloudrift.ai)                       | [Pricing](https://www.cloudrift.ai/pricing) (0.39 \$/h)                |             |      |             |
+| [Apidly Cloud](https://apidly.com)                          | [Pricing](https://apidly.com/pricing) (0.41 \$/h)                      | No          |      |             |
 | [VDSina][vdsina-ref]                                        | L4 (0.43 \$/h)                                                         | No          |      |             |
 | [Jarvislabs](https://jarvislabs.ai)                         | [Pricing](https://jarvislabs.ai/pricing) (0.44 \$/h)                   | No          |      |             |
 | [Valdi](https://valdi.ai)                                   | [Pricing](https://valdi.ai) (0.45 \$/h)                                | No          |      |             |
@@ -539,6 +541,7 @@ while executes with Build (cheap) model.
 | [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
 | [Cloudorado](https://www.cloudorado.com) ⚠️          | VPS  | -         |
 | [CompareVPS](https://www.comparevps.com)             | VPS  | 4+        |
+| [ComparisonHost](https://www.comparisonhost.com)     | All  | 55        |
 | [FindHost](https://www.findhost.app)                 | All  | 218       |
 | [Free LLM API Hub](https://freellmapihub.com)        | LLM  | 60+       |
 | [GetDeploying](https://getdeploying.com)             | All  | 10+       |
