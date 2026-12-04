@@ -2,7 +2,7 @@ name: PR Spam Guard
 # Source: https://github.com/Zijian-Ni/awesome-ai-agents-2026
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened]
 
 permissions:
