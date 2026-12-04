@@ -1,4 +1,4 @@
-# awesome-hosting
+<img width="1443" height="812" alt="image" src="https://github.com/user-attachments/assets/254eb10c-d1b4-4020-866c-3a98dab28884" /># awesome-hosting
 
 List of awesome hosting sorted by minimal plan price
 
@@ -284,6 +284,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [VMHeaven](https://vmheaven.io)                   | [Standard KVM 1](https://vmheaven.io/standard-kvm) (€ 4.99/m)                 | No                 | No                    |                  |
 | [alwaysdata](https://www.alwaysdata.com/en)       | [Plus](https://www.alwaysdata.com/en/offers) (€ 5/m)                          | No                 | Yes                   |                  |
 | [Evolution Host](https://evolution-host.com)      | [Starter](https://evolution-host.com/vps) (€ 5/m)                             | No                 | No                    |                  |
+| [BigCloudy](https://www.bigcloudy.com/)           | [VPS pricing](https://www.bigcloudy.com/vps-hosting) (~5.99 \$/m)             | No                 | No                    |                  |
 | [AlfaHost](https://alfahost.io)                   | [Pricing](https://alfahost.io/?tab=vps) (6 \$/m)                              | No                 | No                    |                  |
 | [CloudTTK](https://cloud.ttk.ru)                  | [VMWare](https://cloud.ttk.ru/infrastructure/#uc-tab2) (6 \$/m)               | No                 | No                    |                  |
 | [GreenCloud](https://greencloudvps.com)           | [SSDKVM-1](https://greencloudvps.com/budget-kvm-vps.php) (6 \$/m)             | No                 | No                    |                  |
