@@ -573,6 +573,7 @@ while executes with Build (cheap) model.
 
 ## Resources
 
+- <https://curatorbits.com/guides/>
 - <https://free-for.dev/#/?id=web-hosting>
 - <https://gist.github.com/bmaupin/0ce79806467804fdbbf8761970511b8c>
 - <https://gist.github.com/bmaupin/d2d243218863320b01b0c1e1ca0cf5f3>
