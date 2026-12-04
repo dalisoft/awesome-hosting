@@ -551,7 +551,7 @@ while executes with Build (cheap) model.
 | [GrabGPU](https://grabgpu.com)                       | GPU  | 22        |
 | [HostBilgim](https://hostbilgim.com/en)              | All  | 1380+     |
 | [HostingHub](https://hostinghub.ru/top/vds/desheviy) | VPS  | 10+       |
-| [InfraRabbit](https://infrarabbit.com/prices/vps)   | All  | 184       |
+| [InfraRabbit](https://infrarabbit.com/prices/vps)    | All  | 184       |
 | [Lantern Works](https://thelanternworks.com)         | GPU  | 25        |
 | [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
 | [NodeRings](https://noderings.com)                   | VPS  | -         |
