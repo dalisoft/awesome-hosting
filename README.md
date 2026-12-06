@@ -173,9 +173,9 @@ List of all Node.js hosting platform <sup>[1](#status)</sup>
 | [Qoddi](https://qoddi.com)                          | [XS](https://qoddi.com/pricing) (6 \$/m)                             | No     | Static-only              |             | All  | No     |
 | [HostPresto](https://hostpresto.com/nodejs-hosting) | [Node.js starter](https://hostpresto.com/nodejs-hosting) (6.85 \$/m) | No     | No                       |             | All  | No     |
 | [Glitch](https://glitch.com) 🛑                     | [Pro](https://glitch.com/pricing) (8 \$/m)                           | No     | Open-source ideas        |             | All  | ?      |
-| [Simafri](https://www.simafri.com/en)               | [App Hosting 1](https://www.simafri.com/en/app-hosting) (9.99 \$/m)  | No     | No                       |             | All  | No     |
 | [GearHost](https://www.gearhost.com)                | [Hobby](https://www.gearhost.com/pricing) (10 \$/m)                  | No     | Yes (1 App + 1 Database) |             | All  | No     |
 | [Prisma Compute](https://www.prisma.io/compute)     | [Starter](https://www.prisma.io/pricing) (10 \$/m)                   | No     | Yes (1M req / month)     |             | All  | No     |
+| [Simafri](https://www.simafri.com/en)               | [App Hosting 1](https://www.simafri.com/en/app-hosting) (10 \$/m)    | No     | No                       |             | All  | No     |
 | [StormKit](https://www.stormkit.io)                 | [Starter](https://www.stormkit.io/#pricing) (20 \$/m)                | No     | Yes (1 App)              |             | All  | No     |
 | [upsun](https://upsun.com)                          | [Professional](https://upsun.com/fixed-pricing)                      | ?      | No                       |             | All  | No     |
 | [OpenShift](https://www.openshift.com)              | [Pay-as-you-Go](https://www.openshift.com/products/pricing)          | 30-day | No                       |             | All  | No     |
@@ -228,7 +228,7 @@ List of Wordpress hosting <sup>[1](#status)</sup>
 
 | Name                                  | Minimal Plan                                                | Trial   | Free | Open Source |
 |---------------------------------------|-------------------------------------------------------------|---------|------|-------------|
-| [Simafri](https://www.simafri.com/en) | [Perso](https://www.simafri.com/en/web-hosting) (3.99 \$/m) | No      |      |             |
+| [Simafri](https://www.simafri.com/en) | [Perso](https://www.simafri.com/en/web-hosting) (4 \$/m)    | No      |      |             |
 | [EasyWP](https://www.easywp.com)      | [Starter](https://www.easywp.com/pricing) (9.88 \$/m)       | 1-Month |      |             |
 | [MoodLensAI](https://moodlensai.com)  | [Builder](https://moodlensai.com/pricing) (10 \$/m)         | 1-Day   |      |             |
 | [Flywheel](https://getflywheel.com)   | [Tiny](https://getflywheel.com/pricing) (15 \$/m)           | No      |      |             |
