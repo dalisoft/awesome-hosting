@@ -246,7 +246,6 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 
 | Name                                              | Minimal plan                                                                  | Trial              | Free                  | Open Source      |
 |---------------------------------------------------|-------------------------------------------------------------------------------|--------------------|-----------------------|------------------|
-| [Rackfjell](https://rackfjell.com) | [VPS plans](https://rackfjell.com/vps/) (7.99 \$/m) | No | No | |
 | [MrVM](https://mrvm.net)                          | [LXC-256](https://mrvm.net/lxc) (€ 0.5/m)                                     | No                 | No                    |                  |
 | [OVHCloud](https://www.ovhcloud.com)              | [Starter](https://www.ovhcloud.com/en/vps) (0.97 \$/m)                        | No                 |                       |                  |
 | [4VPS][4vps-ref]                                  | [See pricing][4vps-ref] (1.5 \$/m)                                            | No                 | No                    |                  |
@@ -301,6 +300,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [Adaptable](https://adaptable.io)                 | Hobby (7 \$/m)                                                                | No                 | Public-repos only     |                  |
 | [FasterHost](https://www.fasterhost.in)           | [Starter](https://www.fasterhost.in/vps-hosting.php) (7.07 \$/m)              | No                 | No                    |                  |
 | [Cloudzy](https://cloudzy.com)                    | [Basic](https://cloudzy.com/pricing) (7.48 \$/m)                              | 14-day             | No                    |                  |
+| [Rackfjell](https://rackfjell.com) | [VPS plans](https://rackfjell.com/vps/) (7.99 \$/m) | No | No | |
 | [Hostworld](https://hostworld.uk)                 | [See pricing](https://hostworld.uk/ssd-vps) (9.58 \$/m)                       | No                 | No                    |                  |
 | [rdp.monster][rdp-monster-ref]                    | [Basic](https://rdp.monster) (€ 9/m)                                          | No                 | No                    |                  |
 | [NoctHost](https://nocthost.com)                  | [Micro](https://nocthost.com/pricing) (10 \$/m)                               | No                 | No                    |                  |
