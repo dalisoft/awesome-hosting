@@ -565,6 +565,7 @@ while executes with Build (cheap) model.
 | [HostingHub](https://hostinghub.ru/top/vds/desheviy) | VPS  | 10+       |
 | [InfraRabbit](https://infrarabbit.com/prices/vps)    | All  | 184       |
 | [Lantern Works](https://thelanternworks.com)         | GPU  | 25        |
+| [Lumvard](https://lumvard.com)                       | All  | 430+      |
 | [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
 | [NodeRings](https://noderings.com)                   | VPS  | -         |
 | [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
