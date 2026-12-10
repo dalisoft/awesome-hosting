@@ -502,6 +502,7 @@ while executes with Build (cheap) model.
 | [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
 | [Cloudorado](https://www.cloudorado.com) ⚠️          | VPS  | -         |
 | [CompareVPS](https://www.comparevps.com)             | VPS  | 4+        |
+| [Dedistock](https://dedistock.com)                   | Dedicated | 41   |
 | [FindHost](https://www.findhost.app)                 | All  | 218       |
 | [GetDeploying](https://getdeploying.com)             | All  | 10+       |
 | [GPUs](https://gpus.io)                              | GPU  | ~5        |
