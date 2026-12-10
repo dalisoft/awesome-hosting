@@ -135,6 +135,7 @@ List of all Container-as-a-Service platform (likely Docker and Podman containers
 | [Rivet](https://rivet.dev)                                            | [Hobby](https://rivet.dev/pricing) (5 \$/m)                                    | No          | Yes                    |             |
 | [Weeny Cloud](https://weeny.cloud)                                    | [Teeny](https://weeny.cloud/pricing) (5 \$/m)                                  | 7-Day       | Free (1 GB, sleeps)    |             |
 | [DeployBase](https://deploybase.io)                                   | [Starter](https://deploybase.io/pricing) (6 \$/m)                              | No          | No                     |             |
+| [Dorca](https://dorca.dev)                                            | [Small](https://dorca.dev/pricing) (6 \$/m)                                    | $20 credit  | No                     |             |
 | [Pethost](https://pethost.dev)                                        | [Starter](https://pethost.dev/#pricing) (€ 9.99/m)                             | No          | No                     |             |
 | [SnapDeploy](https://snapdeploy.dev)                                  | [Always-On Small](https://snapdeploy.dev/pricing) (12 \$/m)                    | No          | 100 h / month          |             |
 | [Fly.io Machines](https://fly.io/docs/machines)                       | [Pay-as-you-Go](https://fly.io/pricing)                                        | No          | No                     |             |
