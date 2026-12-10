@@ -86,8 +86,10 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [Sevalla](https://sevalla.com)                                           | [Pricing](https://sevalla.com/pricing) (5 \$/m)               | $20 credit  | No                |             | Dynamic | No     |
 | [Shiper](https://shiper.app)                                             | [Builder](https://shiper.app/#pricing) (5 \$/m)               | $1          | Yes               |             | Dynamic | -      |
 | [Light Cloud](https://light-cloud.com)                                   | [Lite](https://light-cloud.com/pricing) (5 \$/m)              | No          | Yes               |             | Dynamic | No     |
+| [Zenavo](https://zenavo.app)                                             | [Dev](https://zenavo.app/pricing) (5 \$/m)                    | No          | Yes               |             | Dynamic | No     |
 | [fortrabbit](https://www.fortrabbit.com)                                 | [Small website](https://www.fortrabbit.com/pricing) (€ 4.5/m) | 1-Week      | No                |             | Dynamic | No     |
 | [Render](https://render.com)                                             | [Starter](https://render.com/pricing) (7 \$/m)                | No          | Yes               |             | Dynamic | No     |
+| [blitz.cloud](https://blitz.cloud)                                       | [Pro](https://blitz.cloud/pricing) (€ 7/m)                    | No          | Yes               |             | Dynamic | No     |
 | [Netlify Functions](https://www.netlify.com/platform/core/functions)     | [Personal](https://www.netlify.com/pricing) (9 \$/m)          | No          | Yes               | Yes         |         |        |
 | [Zerops](https://zerops.io)                                              | [Pricing](https://zerops.io/pricing) (10 \$/m)                | No          | No                |             | Dynamic | No     |
 | [Leapcell](https://leapcell.io)                                          | [Plus](https://leapcell.io/pricing) (12.9 \$/m)               | No          | Yes               |             | Dynamic | -      |
@@ -107,6 +109,7 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [Disco](https://disco.cloud)                                             | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Dokku](https://dokku.com)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Dokploy](https://dokploy.com)                                           | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
+| [Noust](https://noust.dev)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Peon](https://peon.sh)                                                  | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
 | [PocketBase](https://pocketbase.io)                                      | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [ServerKit](https://www.serverkit.ai)                                    | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
@@ -127,7 +130,10 @@ List of all Container-as-a-Service platform (likely Docker and Podman containers
 | [podway](https://podway.io)                                           | [Mini](https://podway.io/apps) (4 \$/m)                                        | No          | 1 app                  |             |
 | [Cloudflare Containers](https://developers.cloudflare.com/containers) | [Pay-as-you-Go](https://developers.cloudflare.com/containers/pricing) (5 \$/m) | No          | No                     |             |
 | [DigitalOcean Platform][do-ref]                                       | [Pay-as-you-Go][do-ref] (5 \$/m)                                               | $200 credit | Yes                    |             |
+| [Dockhold](https://dockhold.eu)                                       | Compute (5 \$/m)                                                               | -           | Always-on public apps  |             |
+| [Ownkube](https://ownkube.io)                                         | [Personal](https://ownkube.io/pricing) (5 \$/m)                                | $5 credit   | No                     |             |
 | [Rivet](https://rivet.dev)                                            | [Hobby](https://rivet.dev/pricing) (5 \$/m)                                    | No          | Yes                    |             |
+| [Weeny Cloud](https://weeny.cloud)                                    | [Teeny](https://weeny.cloud/pricing) (5 \$/m)                                  | 7-Day       | Free (1 GB, sleeps)    |             |
 | [DeployBase](https://deploybase.io)                                   | [Starter](https://deploybase.io/pricing) (6 \$/m)                              | No          | No                     |             |
 | [Pethost](https://pethost.dev)                                        | [Starter](https://pethost.dev/#pricing) (€ 9.99/m)                             | No          | No                     |             |
 | [SnapDeploy](https://snapdeploy.dev)                                  | [Always-On Small](https://snapdeploy.dev/pricing) (12 \$/m)                    | No          | 100 h / month          |             |
@@ -158,6 +164,7 @@ List of all Node.js hosting platform <sup>[1](#status)</sup>
 
 | Name                                                | Minimal plan                                                         | Trial  | Free                     | Open Source | Type | Lambda |
 |-----------------------------------------------------|----------------------------------------------------------------------|--------|--------------------------|-------------|------|--------|
+| [ESN Hosting](https://esnoffical.com)               | [Nano](https://panel.esnoffical.com/plans) (0.5 \$/m)                | No     | No                       |             | All  | No     |
 | [FadeHost](https://fadehost.com/app-hosting)        | [Starter](https://fadehost.com/plans-and-limits) (2 \$/m)            | No     | Yes (1 app, 256 MB)      |             | All  | No     |
 | [Northflank](https://northflank.com)                | [Pay-as-you-Go](https://northflank.com/pricing) (2.7 \$/m)           | No     | Developer Sandbox        |             | All  | No     |
 | [Cyclic](https://www.cyclic.sh) 🛑                  | [Usage Based](https://cyclic.sh/pricing) (3 \$/m)                    | No     | Yes (1 app)              |             | All  | Yes    |
@@ -168,6 +175,7 @@ List of all Node.js hosting platform <sup>[1](#status)</sup>
 | [Glitch](https://glitch.com) 🛑                     | [Pro](https://glitch.com/pricing) (8 \$/m)                           | No     | Open-source ideas        |             | All  | ?      |
 | [GearHost](https://www.gearhost.com)                | [Hobby](https://www.gearhost.com/pricing) (10 \$/m)                  | No     | Yes (1 App + 1 Database) |             | All  | No     |
 | [Prisma Compute](https://www.prisma.io/compute)     | [Starter](https://www.prisma.io/pricing) (10 \$/m)                   | No     | Yes (1M req / month)     |             | All  | No     |
+| [Simafri](https://www.simafri.com/en)               | [App Hosting 1](https://www.simafri.com/en/app-hosting) (10 \$/m)    | No     | No                       |             | All  | No     |
 | [StormKit](https://www.stormkit.io)                 | [Starter](https://www.stormkit.io/#pricing) (20 \$/m)                | No     | Yes (1 App)              |             | All  | No     |
 | [upsun](https://upsun.com)                          | [Professional](https://upsun.com/fixed-pricing)                      | ?      | No                       |             | All  | No     |
 | [OpenShift](https://www.openshift.com)              | [Pay-as-you-Go](https://www.openshift.com/products/pricing)          | 30-day | No                       |             | All  | No     |
@@ -187,13 +195,19 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 | [Rollout](https://rollout.run)                                   | -                                                        | No          | Yes       |                   | Static | No     |
 | [Sevalla Static Sites](https://sevalla.com/static-site-hosting)  | -                                                        | No          | Yes       |                   | Static | No     |
 | [deed.page](https://deed.page)                                   | [Hobby](https://deed.page/pricing) (3 \$/m)              | No          | Yes       |                   | Static | No     |
+| [Pagehaus](https://pagehaus.app)                                 | [Personal](https://pagehaus.app/pricing) (4 \$/m)        | No          | Yes       |                   | Static | No     |
+| [Livops](https://livops.dev)                                     | [Hobby](https://livops.dev/en/docs/pricing) (4 \$/m)     | No          | Yes       |                   | Static | No     |
 | [DigitalOcean Platform][do-ref]                                  | [Pay-as-you-Go][do-ref] (5 \$/m)                         | $200 credit | Yes       |                   | Static | No     |
 | [harvis.dev](https://harvis.dev)                                 | [Usage-based](https://harvis.dev/pricing) (5 \$/m)       | No          | Yes       |                   | Static | No     |
+| [Reliant](https://reliantlabs.io)                                | [Pay-as-you-Go](https://reliantlabs.io/pricing) (5 \$/m) | No          | 1 site    |                   | Static | No     |
 | [tiiny.host](https://tiiny.host)                                 | [Tiny](https://tiiny.host) (5 \$/m)                      | No          | No        |                   | Static | No     |
+| [droply](https://droply.so)                                      | [Starter](https://droply.so/pricing) (6 \$/m)            | 7 days      | 1 project |                   | Static | No     |
 | [Qoddi](https://qoddi.com)                                       | [XS](https://qoddi.com/pricing) (6 \$/m)                 | No          | 3 apps    |                   | Static | No     |
 | [Stacktree](https://stacktr.ee)                                  | [Pro](https://stacktr.ee/pricing) (8 \$/m)               | No          | Yes       |                   | Static | No     |
+| [PreviewShip](https://previewship.com)                           | [Pro](https://previewship.com/#pricing) (8.10 \$/m)      | 1 day       | Yes       |                   | Static | No     |
 | [Benchlight](https://benchlight.dev)                             | [Own address](https://benchlight.dev/pricing) (9 \$/m)   | 14 days     | Yes       |                   | Static | No     |
 | [Netlify](https://www.netlify.com)                               | [Personal](https://www.netlify.com/pricing) (9 \$/m)     | No          | Yes       | Yes               | Static | Yes    |
+| [FileShare Pro](https://file-share-pro.com)                      | [Pro](https://file-share-pro.com/pricing) (10 \$/m)      | No          | Yes       |                   | Static | No     |
 | [Layero](https://layero.ru)                                      | [Pro](https://layero.ru/pricing) (12.69 \$/m)            | No          | Yes       |                   | Static | No     |
 | [Sherpa](https://www.sherpa.sh)                                  | [Hobby](https://www.sherpa.sh/pricing) (13.99 \$/m)      | No          | Yes       |                   | Static | Yes    |
 | [dAppling Network](https://dappling.network)                     | [Grow](https://www.dappling.network) (20 \$/user/m)      | No          | Yes       |                   | Static | No     |
@@ -213,14 +227,16 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 
 List of Wordpress hosting <sup>[1](#status)</sup>
 
-| Name                                 | Minimal Plan                                          | Trial   | Free | Open Source |
-|--------------------------------------|-------------------------------------------------------|---------|------|-------------|
-| [EasyWP](https://www.easywp.com)     | [Starter](https://www.easywp.com/pricing) (9.88 \$/m) | 1-Month |      |             |
-| [MoodLensAI](https://moodlensai.com) | [Builder](https://moodlensai.com/pricing) (10 \$/m)   | 1-Day   |      |             |
-| [Flywheel](https://getflywheel.com)  | [Tiny](https://getflywheel.com/pricing) (15 \$/m)     | No      |      |             |
-| [Zabhost](https://zabhost.com) ⚠️    | [Starter](https://zabhost.com/pricing) (20 \$/m)      | No      |      |             |
-| [WP Engine](https://wpengine.com)    | [Startup](https://wpengine.com/plans) (30 \$/m)       | No      |      |             |
-| [Kinsta](https://kinsta.com)         | [Single 20GB](https://kinsta.com/pricing) (35 \$/m)   | 1-Month |      |             |
+| Name                                    | Minimal Plan                                                                   | Trial   | Free | Open Source |
+|-----------------------------------------|--------------------------------------------------------------------------------|---------|------|-------------|
+| [FasterHost](https://www.fasterhost.in) | [WordPress Spark](https://www.fasterhost.in/wordpress-hosting.php) (1.06 \$/m) | No      |      |             |
+| [Simafri](https://www.simafri.com/en)   | [Perso](https://www.simafri.com/en/web-hosting) (4 \$/m)                       | No      |      |             |
+| [EasyWP](https://www.easywp.com)        | [Starter](https://www.easywp.com/pricing) (9.88 \$/m)                          | 1-Month |      |             |
+| [MoodLensAI](https://moodlensai.com)    | [Builder](https://moodlensai.com/pricing) (10 \$/m)                            | 1-Day   |      |             |
+| [Flywheel](https://getflywheel.com)     | [Tiny](https://getflywheel.com/pricing) (15 \$/m)                              | No      |      |             |
+| [Zabhost](https://zabhost.com) ⚠️       | [Starter](https://zabhost.com/pricing) (20 \$/m)                               | No      |      |             |
+| [WP Engine](https://wpengine.com)       | [Startup](https://wpengine.com/plans) (30 \$/m)                                | No      |      |             |
+| [Kinsta](https://kinsta.com)            | [Single 20GB](https://kinsta.com/pricing) (35 \$/m)                            | 1-Month |      |             |
 
 ---
 
@@ -231,7 +247,6 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | Name                                              | Minimal plan                                                                  | Trial              | Free                  | Open Source      |
 |---------------------------------------------------|-------------------------------------------------------------------------------|--------------------|-----------------------|------------------|
 | [MrVM](https://mrvm.net)                          | [LXC-256](https://mrvm.net/lxc) (€ 0.5/m)                                     | No                 | No                    |                  |
-| [Raven Host](https://ravenhost.space/vps-hosting) | [Starter](https://ravenhost.space/vps-hosting) (3.99 \$/m)                    | No                 | No                    |                  |
 | [OVHCloud](https://www.ovhcloud.com)              | [Starter](https://www.ovhcloud.com/en/vps) (0.97 \$/m)                        | No                 |                       |                  |
 | [4VPS][4vps-ref]                                  | [See pricing][4vps-ref] (1.5 \$/m)                                            | No                 | No                    |                  |
 | [AdminVPS][adminvps-ref]                          | [Lite](https://adminvps.ru/vps/vps_russia.php) (1.8 \$/m)                     | No                 | No                    |                  |
@@ -255,6 +270,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [LightSail](https://aws.amazon.com/lightsail)     | [See plans](https://aws.amazon.com/lightsail/pricing) (3.5 \$/m)              | 3-Month            | No                    | Unlimited cloud? |
 | [UpCloud][upcloud-ref] ✅                         | Starter (€ 3/m)                                                               | -                  | $25 credit            |                  |
 | [Waicore][waicore-ref]                            | Germany EP1 (€ 3/m)                                                           | No                 | No                    |                  |
+| [EliteStarHosting](https://elitestarhosting.com)  | [2GB Intel Xeon](https://elitestarhosting.com/en/vps-hosting) (€ 3/m)         | No                 | No                    |                  |
 | [netcup](https://www.netcup.com)                  | [VPS 250 G11s](https://www.netcup.com/en/server/vps) (€ 3.35/m)               | No                 | No                    |                  |
 | [Scaleway](https://www.scaleway.com)              | [Stardust1-s](https://www.scaleway.com/en/pricing) (€ 3.35/m)                 | No                 | No                    |                  |
 | [Arct Cloud](https://www.arct.cloud/pricing)      | [Pricing](https://www.arct.cloud/pricing) (3.89 \$/m)                         | No                 | No                    |                  |
@@ -264,6 +280,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [RuVPS](https://ruvps.net)                        | [VPS-1](https://ruvps.net/en/vps) (4.5 \$/m)                                  | No                 | No                    |                  |
 | [Hetzner](https://www.hetzner.com) ⛔️             | [See plans](https://www.hetzner.com/cloud) (€ 4/m)                            | No                 | No                    |                  |
 | [DataCheap](https://en.datacheap.ru)              | [LINUX](https://en.datacheap.ru/services/arenda-vps-vds-serverov) (4.91 \$/m) | No                 | No                    |                  |
+| [Simafri](https://www.simafri.com/en)             | [VPS Pro 1](https://www.simafri.com/en/vps) (5 \$/m)                          | No                 | No                    |                  |
 | [Akamai Cloud][linode-ref] ✅                     | [Nanode 1GB][linode-ref] (5 \$/m)                                             | $100 credit        | No                    |                  |
 | [Rackgenius](https://rackgenius.com)              | [2GB Value KVM VPS](https://rackgenius.com/vps) (5 \$/m)                      | No                 | No                    |                  |
 | [SSD Nodes](https://www.ssdnodes.com) ⛔️          | [KVM / Small](https://www.ssdnodes.com/pricing) (5 \$/m)                      | 14-day refund only | No                    |                  |
@@ -292,7 +309,9 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [DarkVPS](https://darkvps.pro)                    | [See plans](https://darkvps.pro/#pricing) (€ 15/m)                            | No                 | No                    |                  |
 | [Hosting](https://hosting.com)                    | [VPS XS](https://hosting.com/hosting/vps-hosting/unmanaged/linux) (20 \$/m)   | No                 | No                    |                  |
 | [ScalaHosting](https://www.scalahosting.com)      | [Build #1](https://www.scalahosting.com/linux-vps-hosting.html) (24.95 \$/m)  | No                 | No                    |                  |
+| [Buddy Sandboxes](https://buddy.works/sandboxes)  | [Pro](https://buddy.works/pricing) (29 \$/m)                                  | 14-day             | $1 credit / month     |                  |
 | [fly.io](https://fly.io)                          | [Launch](https://fly.io/plans) (29 \$/m)                                      | No                 | Yes (3 shared-cpu VM) |                  |
+| [Squish](https://squish.co/hosting)               | [Nook](https://squish.co/hosting) (30 \$/m)                                   | No                 | No                    |                  |
 
 ---
 
@@ -305,7 +324,7 @@ List of all managed databases <sup>[1](#status)</sup>
 | [Zenifra](https://www.zenifra.com/en)                           | PostgreSQL             | [DB-Starter](https://www.zenifra.com/en/pricing) (R$ 11.90/m)                                    | Yes          | 1GB Storage      |             |
 | [Bot-Hosting.net](https://bot-hosting.net/database-hosting)     | Any                    | [Starter](https://bot-hosting.net/pricing) (2.29 \$/m)                                           | No           | 512Mb Storage    |             |
 | [Filess](https://filess.io)                                     | Any                    | [Basic](https://filess.io/#pricing) (€ 3/m)                                                      | No           | 10Mb Storage     |             |
-| [Ownkube](https://ownkube.io)                                   | PostgreSQL             | [DB 0.5](https://ownkube.io/pricing) (4 \$/m)                                                    | No           | No               |             |
+| [Ownkube](https://ownkube.io)                                   | PostgreSQL             | [DB 0.5](https://ownkube.io/pricing) (4 \$/m)                                                    | $5 credit    | No               |             |
 | [alwaysdata](https://www.alwaysdata.com/en)                     | Any                    | [Plus](https://www.alwaysdata.com/en/offers) (€ 5/m)                                             | No           | Yes              |             |
 | [freedb.tech](https://freedb.tech)                              | MySQL                  | [PRO](https://freedb.tech) (5 \$/m)                                                              | No           | Yes              |             |
 | [neon](https://neon.tech)                                       | PostgreSQL             | [Launch](https://neon.tech/pricing) (5 \$/m)                                                     | No           | Yes              |             |
@@ -350,6 +369,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Featherless](https://featherless.ai)                       | [Lite](https://featherless.ai/#pricing) (10 \$/m)                      |             |      |             |
 | [clore][clore-ref]                                          | [Pricing][clore-ref] (1.2 \$/day)                                      | No          |      |             |
 | [Lightning](https://lightning.ai)                           | [Pricing](https://lightning.ai/pricing) (50 \$/m)                      | No          | Yes  |             |
+| [OctaSpace](https://octa.space)                             | [Pricing](https://console.octa.space/marketplace/compute) (0.12 \$/h)  | No          |      |             |
 | [VastAI][vastai-ref]                                        | [Pricing](https://vast.ai/pricing) (0.15 \$/h)                         | No          |      |             |
 | [Lium](https://lium.io/?utm_source=awesome-hosting)         | [Pricing](https://lium.io/pricing) (0.16 \$/h)                         | No          |      |             |
 | [Salad](https://salad.com)                                  | [Pricing](https://salad.com/pricing) (0.2 \$/h)                        | No          |      |             |
@@ -363,6 +383,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [CloudTTK](https://cloud.ttk.ru)                            | [Pricing](https://cloud.ttk.ru/computing) (0.38 \$/h)                  | No          |      |             |
 | [dCompute](https://dcompute.cloud)                          | [Pricing](https://dcompute.cloud) (0.38 \$/h)                          |             |      |             |
 | [CloudRift](https://www.cloudrift.ai)                       | [Pricing](https://www.cloudrift.ai/pricing) (0.39 \$/h)                |             |      |             |
+| [Apidly](https://apidly.com)                                | [Pricing](https://apidly.com/pricing)                                  | No          |      |             |
 | [VDSina][vdsina-ref]                                        | L4 (0.43 \$/h)                                                         | No          |      |             |
 | [Jarvislabs](https://jarvislabs.ai)                         | [Pricing](https://jarvislabs.ai/pricing) (0.44 \$/h)                   | No          |      |             |
 | [Valdi](https://valdi.ai)                                   | [Pricing](https://valdi.ai) (0.45 \$/h)                                | No          |      |             |
@@ -377,8 +398,10 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Seimaxim](https://seimaxim.com)                            | [Pricing](https://seimaxim.com/dedicated-servers/gpu) (480 \$/m)       | No          |      |             |
 | [beam](https://beam.cloud)                                  | [Pricing](https://www.beam.cloud/pricing) (0.68 \$/h)                  | No          |      |             |
 | [Cloud4U](https://cloud4u.com)                              | [Pricing](https://cloud4u.com/cloud-hosting/gpu) (0.69 \$/h)           | No          |      |             |
+| [NoctHost](https://nocthost.com/gpu-vps)                    | [Pricing](https://nocthost.com/gpu-vps) (0.73 \$/h)                    | No          |      |             |
 | [CoreWeave](https://coreweave.com)                          | [Pricing](https://coreweave.com/gpu-cloud-pricing) (0.77 \$/h)         | No          |      |             |
 | [Thunder Compute](https://thundercompute.com)               | [Pricing](https://thundercompute.com/pricing) (0.78 \$/h)              | No          |      |             |
+| [GPUwerk](https://gpuwerk.com)                              | [Pricing](https://gpuwerk.com/pricing) (0.79 \$/h)                     | No          |      |             |
 | [Northflank](https://northflank.com)                        | [L4](https://northflank.com/pricing) (0.8 \$/h)                        | No          |      |             |
 | [TitanGPU](https://titangpu.com)                            | [Pricing](https://titangpu.com/#pricing) (€ 0.69/h)                    | No          |      |             |
 | [LeaderGPU](https://leadergpu.com)                          | [Pricing](https://leadergpu.com/#chose-best) (€ 523.38/m)              | No          |      |             |
@@ -393,6 +416,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Nebius](https://nebius.com)                                | [Pricing](https://nebius.com/prices) (2 \$/h)                          | No          |      |             |
 | [DigitalOcean][do-ref] ⚠️                                   | [Pricing][do-ref] (2.5 \$/h)                                           | $200 credit |      |             |
 | [Friendli](https://friendli.ai)                             | [Pricing](https://friendli.ai/products/dedicated-endpoints) (2.9 \$/h) | $5 credit   |      |             |
+| [NEOXIS](https://neoxis.ai)                                 | [3-month term](https://neoxis.ai/pricing) (11680 \$/m)                 | No          |      |             |
 | [GMICloud](https://www.gmicloud.ai)                         | [Pricing](https://www.gmicloud.ai/pricing)                             |             |      |             |
 | [Cerebrium](https://cerebrium.ai)                           | [Pricing](https://cerebrium.ai/pricing)                                |             |      |             |
 | [Fal AI](https://fal.ai)                                    | [Pricing](https://fal.ai/pricing)                                      |             |      |             |
@@ -469,16 +493,19 @@ See [AI Coding Subscriptions](https://github.com/dalisoft/awesome-ai-coding?tab=
 | Name                                                         | Minimal plan                                    | Trial     | Free |
 |--------------------------------------------------------------|-------------------------------------------------|-----------|------|
 | [Cloudflare](https://www.cloudflare.com/products/ai-gateway) | -                                               | -         | -    |
+| [HiAPI](https://hiapi.ai)                                    | [Pricing](https://hiapi.ai/en/pricing)          | $0.10     | -    |
 | [Imagera](https://imagera.ai/llm-api)                        | [Pricing](https://api.imagera.ai/llm/v1/models) | -         | -    |
 | [NagaAI][naga-ai-ref]                                        | [Pricing](https://naga.ac/pricing)              | -         |      |
 | [OpenRouter](https://openrouter.ai)                          | [Pricing](https://openrouter.ai/pricing)        | -         |      |
 | [OrcaRouter](https://orcarouter.ai)                          | [Pricing](https://orcarouter.ai/pricing)        | $5 credit |      |
+| [Outer Labs](https://outerlabs.ai)                           | [Pricing](https://outerlabs.ai/pricing)         | $5 credit | -    |
 | [Requesty][requesty-ai-ref]                                  | [Pricing](https://www.requesty.ai/pricing)      | $6 credit |      |
 | [SayGM](https://saygm.com)                                   | [Pricing](https://saygm.com/models)             | $1 credit | -    |
 | [Surplus Intelligence](https://surplusintelligence.ai)       | [Pricing](https://surplusintelligence.ai)       | -         | -    |
 | [TokenRouter](https://www.tokenrouter.com)                   | [Pricing](https://www.tokenrouter.com/models)   | -         | -    |
-| [UberLLM](https://uberllm.dev)                               | [Pricing](https://uberllm.dev/docs/pricing)     | -         | -    |
+| [MartLLM](https://martllm.com)                               | [Pricing](https://martllm.com/docs/pricing)     | -         | -    |
 | [UsePod.ai](https://usepod.ai)                               | [Pricing](https://usepod.ai)                    | -         | -    |
+| [Vectoree](https://vectoree.ai)                              | [Pricing](https://vectoree.ai/#pricing)         | $5 credit | -    |
 | [Venice](https://venice.ai)                                  | [Pricing](https://venice.ai)                    | -         | -    |
 | [Vercel](https://vercel.com/ai-gateway)                      | [Pricing](https://vercel.com/ai-gateway/models) | -         | -    |
 | [Zyloo](https://zyloo.io)                                    | [Pricing](https://zyloo.io/models)              | -         |      |
@@ -492,10 +519,12 @@ This method known as: Auto-switch, Auto Router
 | [BTL Runtime](https://runtime.badtheorylabs.com)                    | 4%           | $5    | -                           |
 | [Factory Router](https://factory.ai/news/factory-router)            | 0%           | -     | [Droid](https://factory.ai) |
 | [FireRouter](https://app.fireworks.ai/fire-router)                  | -            | $1    | -                           |
+| [Fireworks Nexus](https://nexus.fireworks.ai)                       | $8/m         | -     |                             |
 | [Kilo Auto Efficient](https://kilo.ai/auto-model)                   | 0%           | -     | -                           |
 | [NadirClaw](https://github.com/NadirRouter/NadirClaw)               | -            | -     | -                           |
 | [OpenRouter Auto](https://openrouter.ai/openrouter/auto)            | Platform Fee | -     | -                           |
 | [Orca Router](https://www.orcarouter.ai/solutions/adaptive-routing) | 0%           | -     | -                           |
+| [Standard Compute](https://docs.standardcompute.com/models)         | Fixed rate   | $0.25 | -                           |
 | [Weave Router](https://github.com/workweave/router)                 | -            | -     | -                           |
 
 #### Fusion Model Routers
@@ -505,12 +534,14 @@ This method known as: Fusion, Smart Router.
 How it works: it asks Advisor (smart) model for hard question or planning
 while executes with Build (cheap) model.
 
-| Name                                                         | Fee          | Trial | Tied to                                   |
-|--------------------------------------------------------------|--------------|-------|-------------------------------------------|
-| [Anthropic Advisor](https://code.claude.com/docs/en/advisor) | Model fee    | -     | [Claude API](https://platform.claude.com) |
-| [Devin Fusion](https://cognition.com/blog/devin-fusion)      | 0%           | -     | [Devin CLI](https://devin.ai/cli)         |
-| [OpenRouter Fusion](https://openrouter.ai/openrouter/fusion) | Platform Fee | -     | -                                         |
-| [Sakana Fugu](https://sakana.ai/fugu)                        | Fixed rate   | -     |                                           |
+| Name                                                                                | Fee          | Trial | Tied to                                               |
+|-------------------------------------------------------------------------------------|--------------|-------|-------------------------------------------------------|
+| [Anthropic Advisor](https://code.claude.com/docs/en/advisor)                        | Model fee    | -     | [Claude](https://claude.com)                          |
+| [Antigravity Orchestrator](https://antigravity.google/docs/models)                  | 0%           | -     | [Antigravity](https://antigravity.google)             |
+| [Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion) | Model fee    | -     | [GitHub Copilot](https://github.com/features/copilot) |
+| [Devin Fusion](https://cognition.com/blog/devin-fusion)                             | 0%           | -     | [Devin](https://devin.ai)                             |
+| [OpenRouter Fusion](https://openrouter.ai/openrouter/fusion)                        | Platform Fee | -     | -                                                     |
+| [Sakana Fugu](https://sakana.ai/fugu)                                               | Fixed rate   | -     |                                                       |
 
 ---
 
@@ -523,16 +554,25 @@ while executes with Build (cheap) model.
 | [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
 | [Cloudorado](https://www.cloudorado.com) ⚠️          | VPS  | -         |
 | [CompareVPS](https://www.comparevps.com)             | VPS  | 4+        |
+| [ComparisonHost](https://www.comparisonhost.com)     | All  | 55        |
 | [FindHost](https://www.findhost.app)                 | All  | 218       |
+| [Free LLM API Hub](https://freellmapihub.com)        | LLM  | 60+       |
 | [GetDeploying](https://getdeploying.com)             | All  | 10+       |
+| [GPU Desk](https://gpudesk.in)                       | GPU  | 22        |
 | [GPUs](https://gpus.io)                              | GPU  | ~5        |
 | [GPUVista](https://gpuvista.com)                     | GPU  | 12+       |
 | [GrabGPU](https://grabgpu.com)                       | GPU  | 22        |
+| [HostBilgim](https://hostbilgim.com/en)              | All  | 1380+     |
 | [HostingHub](https://hostinghub.ru/top/vds/desheviy) | VPS  | 10+       |
+| [InfraRabbit](https://infrarabbit.com/prices/vps)    | All  | 184       |
+| [Lantern Works](https://thelanternworks.com)         | GPU  | 25        |
 | [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
+| [NodeRings](https://noderings.com)                   | VPS  | -         |
+| [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
 | [Serverhunter](https://www.serverhunter.com)         | VPS  | 900+      |
 | [serverlist.dev](https://serverlist.dev)             | All  | 44        |
 | [StackRates](https://stackrates.ai)                  | VPS  | 60        |
+| [VPSRanker](https://vpsranker.com)                   | VPS  | 41        |
 | [vpsticker](https://vpsticker.com)                   | VPS  | 15        |
 
 ---
@@ -546,13 +586,17 @@ while executes with Build (cheap) model.
 - <https://free-for.dev/#/?id=web-hosting>
 - <https://gist.github.com/bmaupin/0ce79806467804fdbbf8761970511b8c>
 - <https://gist.github.com/bmaupin/d2d243218863320b01b0c1e1ca0cf5f3>
+- <https://github.com/666break/vps-price-dataset>
+- <https://github.com/AlonDrilich/tld-renewal-prices>
 - <https://github.com/anaibol/awesome-serverless#hosting-and-code-execution-in-the-cloud>
 - <https://github.com/Simpix/researched-prices>
 - <https://hostdealradar.com>
 - <https://hostingshortlist.com/data/price-index>
+- <https://huggingface.co/datasets/InfraRabbit/compute-prices>
 - <https://shielddigest.com/web-hosting>
 - <https://progeofde.tech>
 - <https://vpshostreview.com>
+- <https://workflowcost.srvxr.com>
 - <https://www.flightcontrol.dev>
 - <https://www.vpsbenchmarks.com>
 
