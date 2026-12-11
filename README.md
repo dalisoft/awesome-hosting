@@ -414,6 +414,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Lepton](https://www.lepton.ai)                             | [Pricing](https://www.lepton.ai/pricing) (1.21 \$/h)                   | No          |      |             |
 | [Render Network](https://rendernetwork.com)                 | [Pricing](https://rendernetwork.com/pricing) (€ 1/m)                   |             |      |             |
 | [ShaktiCloud](https://shakticloud.ai)                       | [Spark](https://shakticloud.ai/pricing.html) (1.52 \$/h)               | No          |      |             |
+| [EverXCloud](https://everxcloud.ai)                         | [Pricing](https://everxcloud.ai/en/gpu/rtx-pro-6000-96gb) (1.77 \$/h)  | No          |      |             |
 | [Nebius](https://nebius.com)                                | [Pricing](https://nebius.com/prices) (2 \$/h)                          | No          |      |             |
 | [DigitalOcean][do-ref] ⚠️                                   | [Pricing][do-ref] (2.5 \$/h)                                           | $200 credit |      |             |
 | [Friendli](https://friendli.ai)                             | [Pricing](https://friendli.ai/products/dedicated-endpoints) (2.9 \$/h) | $5 credit   |      |             |
