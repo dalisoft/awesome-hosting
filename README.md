@@ -92,6 +92,7 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [blitz.cloud](https://blitz.cloud)                                       | [Pro](https://blitz.cloud/pricing) (€ 7/m)                    | No          | Yes               |             | Dynamic | No     |
 | [Netlify Functions](https://www.netlify.com/platform/core/functions)     | [Personal](https://www.netlify.com/pricing) (9 \$/m)          | No          | Yes               | Yes         |         |        |
 | [Zerops](https://zerops.io)                                              | [Pricing](https://zerops.io/pricing) (10 \$/m)                | No          | No                |             | Dynamic | No     |
+| [Shipsho](https://shipsho.com)                                           | [Pro](https://shipsho.com/pricing) (12 \$/m)                  | No          | Yes (1 server)    |             | Dynamic | No     |
 | [Leapcell](https://leapcell.io)                                          | [Plus](https://leapcell.io/pricing) (12.9 \$/m)               | No          | Yes               |             | Dynamic | -      |
 | [Sherpa](https://www.sherpa.sh)                                          | [Hobby](https://www.sherpa.sh/pricing) (13.99 \$/m)           | No          | Yes               |             | Dynamic |        |
 | [Vercel](https://vercel.com)                                             | [Pro](https://vercel.com/pricing) (20 \$/m)                   | No          | Yes               |             | Dynamic | Yes    |
