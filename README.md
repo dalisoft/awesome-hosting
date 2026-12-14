@@ -570,6 +570,7 @@ while executes with Build (cheap) model.
 | [InfraRabbit](https://infrarabbit.com/prices/vps)    | All  | 184       |
 | [Lantern Works](https://thelanternworks.com)         | GPU  | 25        |
 | [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
+| [Neocloud Companies](https://neocloudcompanies.com)  | GPU  | 89        |
 | [NodeRings](https://noderings.com)                   | VPS  | -         |
 | [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
 | [Serverhunter](https://www.serverhunter.com)         | VPS  | 900+      |
