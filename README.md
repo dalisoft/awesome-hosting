@@ -574,6 +574,7 @@ while executes with Build (cheap) model.
 | [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
 | [Serverhunter](https://www.serverhunter.com)         | VPS  | 900+      |
 | [serverlist.dev](https://serverlist.dev)             | All  | 44        |
+| [SpotVPS](https://spotvps.com)                       | VPS  | 12        |
 | [StackRates](https://stackrates.ai)                  | VPS  | 103       |
 | [VPSRanker](https://vpsranker.com)                   | VPS  | 41        |
 | [vpsticker](https://vpsticker.com)                   | VPS  | 15        |
