@@ -593,6 +593,7 @@ while executes with Build (cheap) model.
 - <https://github.com/AlonDrilich/tld-renewal-prices>
 - <https://github.com/anaibol/awesome-serverless#hosting-and-code-execution-in-the-cloud>
 - <https://github.com/Simpix/researched-prices>
+- <https://cooprank.com>
 - <https://hostdealradar.com>
 - <https://hostingshortlist.com/data/price-index>
 - <https://huggingface.co/datasets/InfraRabbit/compute-prices>
