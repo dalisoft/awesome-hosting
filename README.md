@@ -206,6 +206,7 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 | [Qoddi](https://qoddi.com)                                       | [XS](https://qoddi.com/pricing) (6 \$/m)                 | No          | 3 apps    |                   | Static | No     |
 | [Stacktree](https://stacktr.ee)                                  | [Pro](https://stacktr.ee/pricing) (8 \$/m)               | No          | Yes       |                   | Static | No     |
 | [PreviewShip](https://previewship.com)                           | [Pro](https://previewship.com/#pricing) (8.10 \$/m)      | 1 day       | Yes       |                   | Static | No     |
+| [AnyShare](https://anyshare.ai)                                  | [Pro](https://anyshare.ai/#pricing) (9 \$/m)             | No          | Yes       |                   | Static | No     |
 | [Benchlight](https://benchlight.dev)                             | [Own address](https://benchlight.dev/pricing) (9 \$/m)   | 14 days     | Yes       |                   | Static | No     |
 | [Netlify](https://www.netlify.com)                               | [Personal](https://www.netlify.com/pricing) (9 \$/m)     | No          | Yes       | Yes               | Static | Yes    |
 | [FileShare Pro](https://file-share-pro.com)                      | [Pro](https://file-share-pro.com/pricing) (10 \$/m)      | No          | Yes       |                   | Static | No     |
