@@ -558,6 +558,7 @@ while executes with Build (cheap) model.
 | [Cheap VPS Finder](https://cheapvpsfinder.com)       | VPS  | 4+        |
 | [Cheap VPS List](https://cheapvpslist.com)           | VPS  | 4+        |
 | [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
+| [CloudCompare.dev](https://cloudcompare.dev)         | All  | 42        |
 | [Cloudorado](https://www.cloudorado.com) ⚠️          | VPS  | -         |
 | [CompareVPS](https://www.comparevps.com)             | VPS  | 4+        |
 | [ComparisonHost](https://www.comparisonhost.com)     | All  | 55        |
