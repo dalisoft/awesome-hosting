@@ -609,6 +609,7 @@ while executes with Build (cheap) model.
 - <https://shielddigest.com/web-hosting>
 - <https://progeofde.tech>
 - <https://vpshostreview.com>
+- <https://vpslu.com>
 - <https://workflowcost.srvxr.com>
 - <https://www.flightcontrol.dev>
 - <https://www.vpsbenchmarks.com>
