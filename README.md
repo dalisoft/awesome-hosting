@@ -474,6 +474,7 @@ See [AI Coding Subscriptions](https://github.com/dalisoft/awesome-ai-coding?tab=
 | [Friendli](https://friendli.ai)               | [Pricing](https://friendli.ai/pricing) (0.15/0.50 \$/1M token)                | -           |      |
 | [Inco AI](https://inco.ai)                    | [Pricing](https://platform.inco.ai) (0.15/0.50 \$/1M token)                   | -           | -    |
 | [LithosAI](https://lithosai.com)              | [Pricing](https://www.lithosai.com/pricing) (0.15/0.50 \$/1M token)           | -           | -    |
+| [NodeHelix](https://nodehelix.io)             | [Pricing](https://nodehelix.io/pricing) (0.15/0.50 \$/1M token)               | -           | -    |
 | [Prism](https://prisminference.com)           | [Pricing](https://prisminference.com/pricing) (0.15/0.50 \$/1M token)         | -           | -    |
 | [ScitiX](https://scitix.ai)                   | [Pricing](https://scitix.ai/inference) (0.15/0.50 \$/1M token)                | -           | -    |
 | [Fireworks.ai](https://fireworks.ai)          | [Pricing](https://fireworks.ai/pricing) (0.15/0.60 \$/1M token)               | $1 credit   |      |
