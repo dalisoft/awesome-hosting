@@ -606,6 +606,7 @@ while executes with Build (cheap) model.
 - <https://hostdealradar.com>
 - <https://hostingshortlist.com/data/price-index>
 - <https://huggingface.co/datasets/InfraRabbit/compute-prices>
+- <https://indieperks.dev>
 - <https://shielddigest.com/web-hosting>
 - <https://progeofde.tech>
 - <https://vpshostreview.com>
