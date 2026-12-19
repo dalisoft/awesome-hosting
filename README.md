@@ -39,6 +39,7 @@ Donations to project with credits on LLM/AI inferences or such bonuses from prov
 - [Static](#static)
 - [Wordpress](#wordpress)
 - [VPS](#vps)
+- [Game Servers](#game-servers)
 - [Database](#database)
 - [GPU Cloud](#gpu-cloud)
 - [AI LLM/Inference](#llminference-api)
@@ -314,6 +315,16 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [Buddy Sandboxes](https://buddy.works/sandboxes)  | [Pro](https://buddy.works/pricing) (29 \$/m)                                  | 14-day             | $1 credit / month     |                  |
 | [fly.io](https://fly.io)                          | [Launch](https://fly.io/plans) (29 \$/m)                                      | No                 | Yes (3 shared-cpu VM) |                  |
 | [Squish](https://squish.co/hosting)               | [Nook](https://squish.co/hosting) (30 \$/m)                                   | No                 | No                    |                  |
+
+---
+
+### Game Servers
+
+List of all Game Server hosting <sup>[1](#status)</sup>
+
+| Name | Minimal plan | Trial | Free | Open Source |
+|------|--------------|-------|------|-------------|
+| [PepeHost](https://pepehost.eu/en/) | [Basic Starter](https://pepehost.eu/en/minecraft-server-hosting) (€ 0.99/w) | 7-Day | No | |
 
 ---
 
