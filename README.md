@@ -322,9 +322,9 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 
 List of all Game Server hosting <sup>[1](#status)</sup>
 
-| Name | Minimal plan | Trial | Free | Open Source |
-|------|--------------|-------|------|-------------|
-| [PepeHost](https://pepehost.eu/en/) | [Basic Starter](https://pepehost.eu/en/minecraft-server-hosting) (€ 0.99/w) | 7-Day | No | |
+| Name                                | Minimal plan                                                                | Trial | Free | Open Source |
+|-------------------------------------|-----------------------------------------------------------------------------|-------|------|-------------|
+| [PepeHost](https://pepehost.eu/en/) | [Basic Starter](https://pepehost.eu/en/minecraft-server-hosting) (€ 0.99/w) | 7-Day | No   |             |
 
 ---
 
