@@ -238,6 +238,7 @@ List of Wordpress hosting <sup>[1](#status)</sup>
 | [Zabhost](https://zabhost.com) ⚠️       | [Starter](https://zabhost.com/pricing) (20 \$/m)                               | No      |      |             |
 | [WP Engine](https://wpengine.com)       | [Startup](https://wpengine.com/plans) (30 \$/m)                                | No      |      |             |
 | [Kinsta](https://kinsta.com)            | [Single 20GB](https://kinsta.com/pricing) (35 \$/m)                            | 1-Month |      |             |
+| [Heijsen](https://heijsen.nl) | [Managed WordPress](https://heijsen.nl/hosting) (€ 39/m yearly, excl. VAT) | No | No | |
 
 ---
 
