@@ -124,6 +124,7 @@ List of all Container-as-a-Service platform (likely Docker and Podman containers
 |-----------------------------------------------------------------------|--------------------------------------------------------------------------------|-------------|------------------------|-------------|
 | [Google Run](https://cloud.google.com/run)                            | [Pay-as-you-Go](https://cloud.google.com/run/pricing) (0.4 \$/m req)           | No          | 2M invocations / month |             |
 | [Zenifra](https://www.zenifra.com/en)                                 | [Static](https://www.zenifra.com/en/pricing) (R$ 5.90/m)                       | No          | 1 app 24/7, 512 MB RAM |             |
+| [Deployka](https://deployka.dev)                                      | [Nano](https://deployka.dev/en/pricing) (1.09 \$/m)                            | 30-Day      | No                     |             |
 | [Northflank](https://northflank.com)                                  | [Pay-as-you-Go](https://northflank.com/pricing) (2.7 \$/m)                     | No          | Developer Sandbox      |             |
 | [Hostim.dev](https://hostim.dev)                                      | [sa-1-1](https://hostim.dev/pricing/) (€ 2.5/m)                                | 5-Day       | No                     |             |
 | [The Vibe Hosting](https://thevibehosting.com)                        | [Pay-as-you-Go](https://thevibehosting.com/pricing) (3.6 \$/m per GB RAM)      | No          | 512 MB 24/7, 1 GB disk |             |
