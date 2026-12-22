@@ -314,6 +314,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [Buddy Sandboxes](https://buddy.works/sandboxes)  | [Pro](https://buddy.works/pricing) (29 \$/m)                                  | 14-day             | $1 credit / month     |                  |
 | [fly.io](https://fly.io)                          | [Launch](https://fly.io/plans) (29 \$/m)                                      | No                 | Yes (3 shared-cpu VM) |                  |
 | [Squish](https://squish.co/hosting)               | [Nook](https://squish.co/hosting) (30 \$/m)                                   | No                 | No                    |                  |
+| [0x Cloud](https://0x.cloud)                      | [See plans](https://0x.cloud/pricing)                                         |                    | No                    |                  |
 
 ---
 
