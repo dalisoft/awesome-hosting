@@ -296,6 +296,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [CloudTTK](https://cloud.ttk.ru)                  | [VMWare](https://cloud.ttk.ru/infrastructure/#uc-tab2) (6 \$/m)               | No                 | No                    |                  |
 | [GreenCloud](https://greencloudvps.com)           | [SSDKVM-1](https://greencloudvps.com/budget-kvm-vps.php) (6 \$/m)             | No                 | No                    |                  |
 | [FFxF](https://ffxf.net)                          | [Nano](https://ffxf.net/pricing) (6.05 \$/m)                                  | $3.56 credit       | No                    |                  |
+| [ServerExpress](https://server.express/vps)       | [Starter](https://server.express/vps) (6.39 \$/m)                             | No                 | No                    |                  |
 | [Hyonix](https://hyonix.com)                      | HS-1 (6.5 \$/m)                                                               | No                 | No                    |                  |
 | [Megahost](https://megahost.kz/vps)               | [SSD-mini](https://megahost.kz/vps) (6.5 \$/m)                                | No                 | No                    |                  |
 | [Adaptable](https://adaptable.io)                 | Hobby (7 \$/m)                                                                | No                 | Public-repos only     |                  |
