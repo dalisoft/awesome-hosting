@@ -611,6 +611,7 @@ while executes with Build (cheap) model.
 - <https://github.com/Simpix/researched-prices>
 - <https://hostdealradar.com>
 - <https://hostingshortlist.com/data/price-index>
+- <https://html5advent.com/tools/vps-size-calculator>
 - <https://huggingface.co/datasets/InfraRabbit/compute-prices>
 - <https://shielddigest.com/web-hosting>
 - <https://progeofde.tech>
