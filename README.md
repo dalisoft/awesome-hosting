@@ -128,6 +128,7 @@ List of all Container-as-a-Service platform (likely Docker and Podman containers
 | [Deployka](https://deployka.dev)                                      | [Nano](https://deployka.dev/en/pricing) (1.09 \$/m)                            | 30-Day      | No                     |             |
 | [Northflank](https://northflank.com)                                  | [Pay-as-you-Go](https://northflank.com/pricing) (2.7 \$/m)                     | No          | Developer Sandbox      |             |
 | [Hostim.dev](https://hostim.dev)                                      | [sa-1-1](https://hostim.dev/pricing/) (€ 2.5/m)                                | 5-Day       | No                     |             |
+| [ZepRun](https://zeprun.dev)                                          | [Starter](https://zeprun.dev/pricing) (2.99 \$/m)                              | No          | 1 app (512 MB, sleeps) |             |
 | [The Vibe Hosting](https://thevibehosting.com)                        | [Pay-as-you-Go](https://thevibehosting.com/pricing) (3.6 \$/m per GB RAM)      | No          | 512 MB 24/7, 1 GB disk |             |
 | [podway](https://podway.io)                                           | [Mini](https://podway.io/apps) (4 \$/m)                                        | No          | 1 app                  |             |
 | [Cloudflare Containers](https://developers.cloudflare.com/containers) | [Pay-as-you-Go](https://developers.cloudflare.com/containers/pricing) (5 \$/m) | No          | No                     |             |
