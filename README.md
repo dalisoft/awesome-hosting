@@ -382,6 +382,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [TensorDock](https://tensordock.com)                        | [Pricing](https://tensordock.com/cloud-gpus) (0.2 \$/h)                | No          |      |             |
 | [Novita](https://novita.ai)                                 | [Pricing](https://novita.ai/gpu-instance/pricing) (0.21 \$/h)          | $20 credit  |      |             |
 | [CloudGPU](https://cloudgpu.app)                            | [Pricing](https://cloudgpu.app/pricing) (0.21 \$/h)                    | No          |      |             |
+| [CoreHu](https://corehu.com)                                | [Pricing](https://corehu.com/gpu-prices) (0.21 \$/h)                   | No          |      |             |
 | [RunPod][runpod-ref]                                        | [Pricing][runpod-ref] (0.22 \$/h)                                      | $5 credit   |      |             |
 | [Runcrate](https://www.runcrate.ai)                         | [Pricing](https://www.runcrate.ai/pricing) (0.23 \$/h)                 | No          |      |             |
 | [Akash](https://akash.network)                              | [Pricing](https://akash.network/pricing/gpus) (0.26 \$/h)              |             |      |             |
