@@ -619,6 +619,7 @@ while executes with Build (cheap) model.
 - <https://workflowcost.srvxr.com>
 - <https://www.flightcontrol.dev>
 - <https://www.vpsbenchmarks.com>
+- <https://www.sogoh.com/tools/n8n-cloud-vs-selfhost-calculator/>
 
 ---
 
