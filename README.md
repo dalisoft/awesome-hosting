@@ -197,6 +197,7 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 | [Rollout](https://rollout.run)                                   | -                                                        | No          | Yes       |                   | Static | No     |
 | [Sevalla Static Sites](https://sevalla.com/static-site-hosting)  | -                                                        | No          | Yes       |                   | Static | No     |
 | [deed.page](https://deed.page)                                   | [Hobby](https://deed.page/pricing) (3 \$/m)              | No          | Yes       |                   | Static | No     |
+| [Sobolak Hosting](https://sobolak.org)                           | [Starter](https://sobolak.org) (3 \$/m)                  | No          | 1 site    |                   | Static | No     |
 | [Pagehaus](https://pagehaus.app)                                 | [Personal](https://pagehaus.app/pricing) (4 \$/m)        | No          | Yes       |                   | Static | No     |
 | [Livops](https://livops.dev)                                     | [Hobby](https://livops.dev/en/docs/pricing) (4 \$/m)     | No          | Yes       |                   | Static | No     |
 | [DigitalOcean Platform][do-ref]                                  | [Pay-as-you-Go][do-ref] (5 \$/m)                         | $200 credit | Yes       |                   | Static | No     |
@@ -233,6 +234,7 @@ List of Wordpress hosting <sup>[1](#status)</sup>
 | Name                                    | Minimal Plan                                                                   | Trial   | Free | Open Source |
 |-----------------------------------------|--------------------------------------------------------------------------------|---------|------|-------------|
 | [FasterHost](https://www.fasterhost.in) | [WordPress Spark](https://www.fasterhost.in/wordpress-hosting.php) (1.06 \$/m) | No      |      |             |
+| [Sobolak Hosting](https://sobolak.org)  | [Starter](https://sobolak.org/wordpress) (3 \$/m)                              | No      |      |             |
 | [Simafri](https://www.simafri.com/en)   | [Perso](https://www.simafri.com/en/web-hosting) (4 \$/m)                       | No      |      |             |
 | [EasyWP](https://www.easywp.com)        | [Starter](https://www.easywp.com/pricing) (9.88 \$/m)                          | 1-Month |      |             |
 | [MoodLensAI](https://moodlensai.com)    | [Builder](https://moodlensai.com/pricing) (10 \$/m)                            | 1-Day   |      |             |
