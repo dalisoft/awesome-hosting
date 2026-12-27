@@ -385,6 +385,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [RunPod][runpod-ref]                                        | [Pricing][runpod-ref] (0.22 \$/h)                                      | $5 credit   |      |             |
 | [Runcrate](https://www.runcrate.ai)                         | [Pricing](https://www.runcrate.ai/pricing) (0.23 \$/h)                 | No          |      |             |
 | [Akash](https://akash.network)                              | [Pricing](https://akash.network/pricing/gpus) (0.26 \$/h)              |             |      |             |
+| [GPYou](https://gpyou.ai)                                   | [Pricing](https://gpyou.ai/gpus) (0.26 \$/h)                           |             |      |             |
 | [gpu.nz](https://gpu.nz/en)                                 | [Pricing](https://gpu.nz/en/pricing) (0.31 \$/h)                       | No          |      |             |
 | [CUDO Compute](https://www.cudocompute.com)                 | [Pricing](https://www.cudocompute.com/gpu-rental) (0.35 \$/h)          | No          |      |             |
 | [EmpirioLabs AI](https://empiriolabs.ai)                    | [Pricing](https://empiriolabs.ai/gpu-cloud) (0.35 \$/h)                | No          |      |             |
