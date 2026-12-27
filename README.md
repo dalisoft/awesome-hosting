@@ -210,6 +210,7 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 | [PreviewShip](https://previewship.com)                           | [Pro](https://previewship.com/#pricing) (8.10 \$/m)      | 1 day       | Yes       |                   | Static | No     |
 | [Benchlight](https://benchlight.dev)                             | [Own address](https://benchlight.dev/pricing) (9 \$/m)   | 14 days     | Yes       |                   | Static | No     |
 | [Netlify](https://www.netlify.com)                               | [Personal](https://www.netlify.com/pricing) (9 \$/m)     | No          | Yes       | Yes               | Static | Yes    |
+| [Statpio](https://statpio.com)                                   | [Solo Pro](https://statpio.com/pricing) (9 \$/m)         | 7 days      | 1 website |                   | Static | No     |
 | [FileShare Pro](https://file-share-pro.com)                      | [Pro](https://file-share-pro.com/pricing) (10 \$/m)      | No          | Yes       |                   | Static | No     |
 | [Layero](https://layero.ru)                                      | [Pro](https://layero.ru/pricing) (12.69 \$/m)            | No          | Yes       |                   | Static | No     |
 | [Sherpa](https://www.sherpa.sh)                                  | [Hobby](https://www.sherpa.sh/pricing) (13.99 \$/m)      | No          | Yes       |                   | Static | Yes    |
