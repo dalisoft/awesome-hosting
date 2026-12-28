@@ -109,9 +109,9 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [Coolify](https://coolify.io)                                            | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Disco](https://disco.cloud)                                             | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Dokku](https://dokku.com)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
-| [Dokploy](https://dokploy.com)           n                                | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
-|[FrancoBase](https://github.com/jarrenmopar-star/francobase)|Your infrastructure|-|Self-Hosted|Yes|Dynamic|-|
-|[Noust](https://noust.dev)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
+| [Dokploy](https://dokploy.com)                                           | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
+| [FrancoBase](https://github.com/jarrenmopar-star/francobase)|Your infrastructure|-|Self-Hosted|Yes|Dynamic|-|
+| [Noust](https://noust.dev)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Peon](https://peon.sh)                                                  | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
 | [PocketBase](https://pocketbase.io)                                      | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [ServerKit](https://www.serverkit.ai)                                    | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
