@@ -114,6 +114,7 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [Peon](https://peon.sh)                                                  | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
 | [PocketBase](https://pocketbase.io)                                      | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [ServerKit](https://www.serverkit.ai)                                    | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
+| [Shipkeep](https://shipkeep.dev)                                         | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
 
 ---
 
