@@ -198,3 +198,5 @@ Detailed information with metadata, for example
 ### PR commits
 
 Always should be fresh and rebased from `master` branch
+
+- **Status badges:** If an entry has a broken link, is in beta/unmaintained/deprecated/EOL, or commercial (matching the `## Status` legend in `README.md`), append the appropriate status badge right after `[Name](url)` (e.g. `⚠️`, `⛔️`, `❌`, `🛑`, `💲`). Never add `✅` (maintainer-only).
