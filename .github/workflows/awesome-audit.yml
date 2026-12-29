@@ -3,7 +3,7 @@ name: Awesome Audit
 on:
   pull_request_target:
     branches: [master]
-    types: [opened, reopened, synchronize, ready_for_review, closed]
+    types: [opened, reopened, synchronize, ready_for_review]
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: dalisoft/awesome-ci-action@v0.0.16
+      - uses: dalisoft/awesome-ci-action@v0.0.17
         with:
           config_path: .github/awesome-audit.yml
           auto_merge: ${{ vars.UNSAFE_ALLOW_AUTO_MERGE == '1' }}

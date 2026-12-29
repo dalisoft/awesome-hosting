@@ -1,0 +1,37 @@
+name: Cleanup Merged Branches
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # 05:00 GMT+5 daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  cleanup:
+    name: Delete merged branches (dalisoft & dependabot)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Delete merged head branches
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          open_refs=$(gh api "repos/$GH_REPO/pulls?state=open&per_page=100" --jq '.[].head.ref')
+          gh api "repos/$GH_REPO/branches?per_page=100" --jq '.[].name' | while IFS= read -r branch; do
+            [ -z "$branch" ] || [ "$branch" = "$DEFAULT_BRANCH" ] && continue
+            if printf '%s\n' "$open_refs" | grep -Fxq "$branch"; then
+              continue
+            fi
+            owner="${GH_REPO%%/*}"
+            merged=$(gh api "repos/$GH_REPO/pulls?state=closed&head=$owner:$branch&per_page=5" \
+              --jq '[.[] | select(.merged_at != null and (.user.login == "dalisoft" or .user.login == "dependabot[bot]"))] | length')
+            if [ "${merged:-0}" -gt 0 ]; then
+              echo "Deleting merged branch: $branch"
+              gh api -X DELETE "repos/$GH_REPO/git/refs/heads/$branch" || true
+            fi
+          done
