@@ -193,6 +193,7 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 | [BrewPage](https://brewpage.app)                                 | -                                                        | No          | Yes       |                   | Static | No     |
 | [FreeKit](https://freekit.dev)                                   | -                                                        | No          | Yes       |                   | Static | No     |
 | [Github Pages](https://pages.github.com)                         | -                                                        | No          | Yes       |                   | Static | No     |
+| [Kiwifold](https://kiwifold.com)                                 | -                                                        | No          | Yes       |                   | Static | No     |
 | [MyVibe](https://myvibe.so)                                      | -                                                        | No          | Yes       |                   | Static | No     |
 | [Rollout](https://rollout.run)                                   | -                                                        | No          | Yes       |                   | Static | No     |
 | [Sevalla Static Sites](https://sevalla.com/static-site-hosting)  | -                                                        | No          | Yes       |                   | Static | No     |
