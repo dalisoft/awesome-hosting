@@ -2,7 +2,7 @@
 authorized_access:
   - dalisoft
   - dependabot[bot]
-minimum_account_age: 60
+minimum_account_age: 60 # days
 minimum_project_age: 45
 auto_close_project_age: 15 # auto-reject & close PRs for projects <= 15d old
 minimum_github_stars: 15
