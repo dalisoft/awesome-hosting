@@ -17,12 +17,17 @@ concurrency:
 
 jobs:
   audit:
-    uses: dalisoft/awesome-ci-action/.github/workflows/awesome-audit.yml@v0.0.2
-    with:
-      config_path: .github/awesome-audit.yml
-      auto_merge: ${{ vars.UNSAFE_ALLOW_AUTO_MERGE == '1' }}
-    secrets:
-      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
-      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-      REVIEWER_TOKEN: ${{ secrets.REVIEWER_TOKEN }}
-      FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+    name: Awesome Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: dalisoft/awesome-ci-action@v0.0.3
+        with:
+          config_path: .github/awesome-audit.yml
+          auto_merge: ${{ vars.UNSAFE_ALLOW_AUTO_MERGE == '1' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REVIEWER_TOKEN: ${{ secrets.REVIEWER_TOKEN }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
