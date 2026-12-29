@@ -20,6 +20,7 @@ jobs:
     uses: dalisoft/awesome-ci-action/.github/workflows/awesome-audit.yml@main
     with:
       config_path: .github/awesome-audit.yml
+      authorized_access: "dalisoft,dependabot[bot]"
       minimum_account_age: 45
       minimum_project_age: 45
       require_starred: true

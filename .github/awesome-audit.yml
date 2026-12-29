@@ -1,4 +1,7 @@
 # .github/awesome-audit.yml for dalisoft/awesome-hosting
+authorized_access:
+  - dalisoft
+  - dependabot[bot]
 minimum_account_age: 45
 minimum_project_age: 45
 minimum_github_stars: 15
