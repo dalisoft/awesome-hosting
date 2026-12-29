@@ -1,0 +1,33 @@
+name: Rerun Audit on Star
+
+on:
+  watch:
+    types: [started]
+
+permissions:
+  actions: write
+  pull-requests: read
+
+jobs:
+  rerun:
+    name: Rerun Awesome Audit for starring PR author
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Rerun failed Awesome Audit for actor's open PRs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          shas=$(gh api "repos/$GH_REPO/pulls?state=open&per_page=100" \
+            --jq --arg a "$ACTOR" '.[] | select(.user.login == $a) | .head.sha')
+          [ -z "$shas" ] && exit 0
+          for sha in $shas; do
+            run_id=$(gh api "repos/$GH_REPO/actions/runs?head_sha=$sha&per_page=10" \
+              --jq '[.workflow_runs[] | select(.name == "Awesome Audit" and .conclusion == "failure")][0].id // empty')
+            if [ -n "$run_id" ]; then
+              echo "Rerunning Awesome Audit run $run_id for @$ACTOR ($sha)"
+              gh api -X POST "repos/$GH_REPO/actions/runs/$run_id/rerun" || true
+            fi
+          done
