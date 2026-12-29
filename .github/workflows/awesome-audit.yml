@@ -8,7 +8,10 @@ on:
     types: [opened, reopened, synchronize, ready_for_review]
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
 
 concurrency:
   group: awesome-audit-${{ github.event.pull_request.number || github.ref }}
