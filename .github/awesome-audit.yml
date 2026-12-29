@@ -26,7 +26,6 @@ models:
   vision_reasoning_effort: high
 
 checks:
-  embed_weight: 0
   require_english: true
   require_public_pricing: true
   require_self_serve: true
