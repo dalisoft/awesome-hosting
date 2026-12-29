@@ -1,8 +1,6 @@
 name: Awesome Audit
 
 on:
-  push:
-    branches: [master]
   pull_request_target:
     branches: [master]
     types: [opened, reopened, synchronize, ready_for_review]
