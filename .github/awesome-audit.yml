@@ -4,6 +4,7 @@ authorized_access:
   - dependabot[bot]
 minimum_account_age: 60
 minimum_project_age: 45
+auto_close_project_age: 15
 minimum_github_stars: 15
 require_starred: true
 require_branch_up_to_date: warn # warn (optional/preferred) | fail | off
