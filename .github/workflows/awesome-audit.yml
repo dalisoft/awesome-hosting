@@ -31,10 +31,7 @@ jobs:
         email: bot@dalisoft.dev
         on_behalf_of: Dav
     secrets:
-      DATABASE_URL: ${{ secrets.NEON_DATABASE_URL }}
       LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
       FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
-      REVIEWER_GPG_KEY: ${{ secrets.REVIEWER_GPG_KEY }}
-      REVIEWER_GPG_PASSPHRASE: ${{ secrets.REVIEWER_GPG_PASSPHRASE }}
       REVIEWER_TOKEN: ${{ secrets.REVIEWER_TOKEN }}
