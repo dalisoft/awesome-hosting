@@ -81,6 +81,7 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [DigitalOcean Platform][do-ref]                                          | [Pay-as-you-Go][do-ref] (5 \$/m)                              | $200 credit | Yes               |             | Static  | No     |
 | [ApexWeave](https://apexweave.com)                                       | [Plans](https://apexweave.com/compare) (5 \$/m)               | Yes         | Yes               |             | Dynamic | No     |
 | [Heroku](https://www.heroku.com)                                         | [Eco](https://www.heroku.com/pricing) (5 \$/m)                | No          | No                |             | Dynamic | No     |
+| [MoorHost](https://moorhost.com)                                         | [Hobby](https://moorhost.com/pricing) (5 \$/m)                | No          | Yes               |             | Dynamic | No     |
 | [PocketHost](https://pockethost.io)                                      | [Starter](https://pockethost.io/pricing) (5 \$/m)             | No          | Yes               |             | Dynamic |        |
 | [litegix](https://litegix.com) ⚠️                                        | [Hobby](https://litegix.com/pricing) (5 \$/m)                 | No          | Yes               |             | Dynamic | -      |
 | [Sevalla](https://sevalla.com)                                           | [Pricing](https://sevalla.com/pricing) (5 \$/m)               | $20 credit  | No                |             | Dynamic | No     |
