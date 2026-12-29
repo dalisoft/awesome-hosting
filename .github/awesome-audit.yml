@@ -21,6 +21,7 @@ reviewer:
   name: Davlatjon Shavkatov
   email: opensource@dalisoft.uz
   on_behalf_of: Dav
+  url: https://github.com/dalisoft
 
 models:
   vision: gpt-6-luna
