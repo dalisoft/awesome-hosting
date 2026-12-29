@@ -17,8 +17,9 @@ concurrency:
 
 jobs:
   audit:
-    uses: dalisoft/awesome-ci-action/.github/workflows/awesome-audit.yml@main
+    uses: dalisoft/awesome-ci-action/.github/workflows/awesome-audit.yml@v0.0.1
     with:
+      audit_ref: v0.0.1
       config_path: .github/awesome-audit.yml
       authorized_access: "dalisoft,dependabot[bot]"
       minimum_account_age: 60
