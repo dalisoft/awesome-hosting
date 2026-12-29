@@ -2,7 +2,7 @@
 authorized_access:
   - dalisoft
   - dependabot[bot]
-minimum_account_age: 45
+minimum_account_age: 60
 minimum_project_age: 45
 minimum_github_stars: 15
 require_starred: true
@@ -17,8 +17,8 @@ pr:
   branch: skip    # check | skip (default: skip)
 
 reviewer:
-  name: Awesome Audit Bot
-  email: bot@dalisoft.dev
+  name: Davlatjon Shavkatov
+  email: opensource@dalisoft.uz
   on_behalf_of: Dav
 
 models:
