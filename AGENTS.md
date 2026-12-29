@@ -1,6 +1,21 @@
 # AGENTS
 
-Guide on how lists we're made and how it works.
+Guide on how lists are made and how automated PR review works.
+
+## Automated CI Pre-Flight & Audit Checklist (MUST PASS)
+
+Every external PR is audited automatically by `dalisoft/awesome-ci-action`. Verify **all** items below before opening or updating a PR so CI passes on the first try:
+
+1. **Allowed files:** Edit only `README.md` (1 entry per PR for fast review).
+2. **Markdown formatting (`rumdl`):** Run `rumdl fmt --config .rumdl.toml README.md` and verify `rumdl check --config .rumdl.toml README.md` exits 0.
+3. **Signed commits:** Every commit MUST be GPG/SSH-signed (`git commit -S`).
+4. **PR title:** Use Conventional Commits format, e.g. `docs(vps): add ExampleHost`.
+5. **Branch freshness (preferred):** Keep your branch up to date with `master`.
+6. **Author eligibility:** GitHub account must be ≥ 60 days old and must have starred `dalisoft/awesome-hosting`.
+7. **Project / domain age (STRICT):** Domain (RDAP) or GitHub repo must be **≥ 45 days old**. Projects **≤ 15 days old** are strictly rejected and auto-closed.
+8. **URL hygiene:** Direct canonical HTTPS URL only — no redirects, no UTM/ref/affiliate params, no URL shorteners, no trailing `/`, and pricing links must point to a human-readable web page (never `/api/` or `.json`).
+9. **No duplicates:** Case-insensitive `grep` against `README.md` (including redirected canonical domains).
+10. **Live site & pricing check:** Site must be live, have an English version, self-serve signup, and a public pricing page whose flat monthly price (`$/m` or `€/m`) matches the table cell. (Aggregators, Resources, GPU Cloud hourly, and Tokens per-1M-token rows follow their section rules below.)
 
 ## Refs
 
@@ -9,7 +24,7 @@ REF1: [README](./README.md)
 ## Rules
 
 - Always read latest :REF1 before any action
-- Always run `npx prettier -c README.md --write` after any modification on :REF1
+- Always run `rumdl fmt --config .rumdl.toml README.md` after any modification on :REF1
 - Always fetch actual name, URL, pricing and other fields value of entry before adding, updating or modifying :REF1
 - Always use **monthly** plan pricing as reference, never use temporarily discounts, yearly discounts as permanent pricing
 - URL last uneless `/` should be striped. No unnecessary `/` on end
