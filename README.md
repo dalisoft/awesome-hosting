@@ -561,6 +561,7 @@ while executes with Build (cheap) model.
 
 | Name                                                 | Type | Providers |
 |------------------------------------------------------|------|-----------|
+| [AIblogly][aiblogly-gpu]                             | GPU  | 12        |
 | [Cheap VPS Finder](https://cheapvpsfinder.com)       | VPS  | 4+        |
 | [Cheap VPS List](https://cheapvpslist.com)           | VPS  | 4+        |
 | [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
@@ -631,6 +632,7 @@ MIT
 [4vps-ref]: https://4vps.su/r/9vcdaY54bGZ8
 [adminvps-ref]: https://my.adminvps.ru/aff.php?aff=28412
 [aeza-ref]: https://aeza.net/?ref=550011
+[aiblogly-gpu]: https://www.aiblogly.com/gpu-cloud-providers-list-and-their-latest-pricing
 [aiven-ref]: https://console.aiven.io/signup?referral_code=c5lqcgdy1bmva03f1jer
 [alibaba-cloud-ref]: https://www.alibabacloud.com/campaign/benefits?referral_code=A924PN
 [clore-ref]: https://clore.ai?ref_id=op6qrcpw
