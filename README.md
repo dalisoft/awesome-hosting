@@ -574,6 +574,7 @@ while executes with Build (cheap) model.
 | [GetDeploying](https://getdeploying.com)             | All  | 10+       |
 | [Good Web Hosts](https://www.goodwebhosts.com)       | All  | 19        |
 | [GPU Desk](https://gpudesk.in)                       | GPU  | 22        |
+| [GPUCompare.cloud](https://gpucompare.cloud)         | GPU  | 32        |
 | [GPUs](https://gpus.io)                              | GPU  | ~5        |
 | [GPUVista](https://gpuvista.com)                     | GPU  | 12+       |
 | [GrabGPU](https://grabgpu.com)                       | GPU  | 22        |
