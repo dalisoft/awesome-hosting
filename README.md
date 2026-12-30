@@ -585,6 +585,7 @@ while executes with Build (cheap) model.
 | [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
 | [Neocloud Companies](https://neocloudcompanies.com)  | GPU  | 89        |
 | [NodeRings](https://noderings.com)                   | VPS  | -         |
+| [offers.ninja](https://offers.ninja/)                | All  | 230       |
 | [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
 | [Serverhunter](https://www.serverhunter.com)         | VPS  | 900+      |
 | [serverlist.dev](https://serverlist.dev)             | All  | 44        |
