@@ -20,8 +20,9 @@ jobs:
           GH_REPO: ${{ github.repository }}
           ACTOR: ${{ github.actor }}
         run: |
-          shas=$(gh api "repos/$GH_REPO/pulls?state=open&per_page=100" \
-            --jq --arg a "$ACTOR" '.[] | select(.user.login == $a) | .head.sha')
+          set -o pipefail
+          shas=$(gh api "repos/$GH_REPO/pulls?state=open&per_page=100" |
+            jq -r --arg a "$ACTOR" '.[] | select(.user.login == $a) | .head.sha')
           [ -z "$shas" ] && exit 0
           for sha in $shas; do
             run_id=$(gh api "repos/$GH_REPO/actions/runs?head_sha=$sha&per_page=10" \
