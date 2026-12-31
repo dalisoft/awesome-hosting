@@ -47,4 +47,4 @@ criteria:
     - 'Primary URL must be the product homepage/landing page (not a docs.* or /docs documentation page).'
     - 'GPU Cloud uses hourly pricing ($/hr); LLM/Inference API (Tokens, Gateways, Proxy services, Routers) uses per-token/PAYG ($/1M tokens) or subscription pricing.'
     - 'Aggregators and Resources: substantial hosting comparison directories, price trackers, and curated resources are valid without their own paid hosting plans (reject thin listicles or AI-generated review blogs; Resources entries keep bare links without descriptions).'
-    - 'Category boundaries: BaaS abstracts backend infrastructure (container hosts go to Containers); VPS requires real VPS/VDS (not shared hosting, managed AI-agent wrappers, or game servers).'
+    - 'Category boundaries: BaaS includes Backend-as-a-Service platforms and self-hosted PaaS/deployment panels running on your own infrastructure (Coolify, Dokploy, CapRover, Dokku, ServerKit, Levelrail); Containers is strictly for hosted Container-as-a-Service providers (Docker/Podman cloud hosts); VPS requires real VPS/VDS (not shared hosting, managed AI-agent wrappers, or game servers).'

@@ -110,6 +110,7 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 | [Disco](https://disco.cloud)                                             | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Dokku](https://dokku.com)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Dokploy](https://dokploy.com)                                           | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
+| [Levelrail](https://levelrail.com)                                       | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
 | [Noust](https://noust.dev)                                               | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
 | [Peon](https://peon.sh)                                                  | Your infrastructure                                           | -           | Self-Hosted       | Yes         | Dynamic | -      |
 | [PocketBase](https://pocketbase.io)                                      | Your infrastructure                                           | -           | Self-Hosted       |             | Dynamic | -      |
@@ -141,7 +142,6 @@ List of all Container-as-a-Service platform (likely Docker and Podman containers
 | [DeployBase](https://deploybase.io)                                   | [Starter](https://deploybase.io/pricing) (6 \$/m)                              | No          | No                     |             |
 | [Pethost](https://pethost.dev)                                        | [Starter](https://pethost.dev/#pricing) (€ 9.99/m)                             | No          | No                     |             |
 | [SnapDeploy](https://snapdeploy.dev)                                  | [Always-On Small](https://snapdeploy.dev/pricing) (12 \$/m)                    | No          | 100 h / month          |             |
-| [Levelrail](https://levelrail.com)                                    | Your infrastructure                                                            | -           | Self-Hosted            | Yes         |
 
 ### Lambda
 
