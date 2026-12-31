@@ -8,7 +8,7 @@ auto_close_project_age: 15 # auto-reject & close PRs for projects <= 15d old
 minimum_github_stars: 15
 require_starred: true
 require_branch_up_to_date: warn # warn (optional/preferred) | fail | off
-signed_commits: true
+signed_commits: false
 auto_merge_min_score: 0.82
 reject_max_score: 0.36
 
