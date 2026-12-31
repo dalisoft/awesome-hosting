@@ -561,40 +561,40 @@ while executes with Build (cheap) model.
 
 ### Aggregators
 
-| Name                                                 | Type | Providers |
-|------------------------------------------------------|------|-----------|
-| [Cheap VPS Finder](https://cheapvpsfinder.com)       | VPS  | 4+        |
-| [Cheap VPS List](https://cheapvpslist.com)           | VPS  | 4+        |
-| [Cloud GPUs](https://cloud-gpus.com)                 | GPU  | ~5        |
-| [CloudCompare.dev](https://cloudcompare.dev)         | All  | 40+       |
-| [Cloudorado](https://www.cloudorado.com) ⚠️          | VPS  | -         |
-| [CompareVPS](https://www.comparevps.com)             | VPS  | 4+        |
-| [ComparisonHost](https://www.comparisonhost.com)     | All  | 55        |
-| [Compute Comparison](https://computecomparison.com/live-gpu-cloud-compute-prices) | GPU  | 150       |
-| [Dedistock](https://dedistock.com)                   | VDS  | 41        |
-| [FindHost](https://www.findhost.app)                 | All  | 218       |
-| [Free LLM API Hub](https://freellmapihub.com)        | LLM  | 60+       |
-| [GetDeploying](https://getdeploying.com)             | All  | 10+       |
-| [Good Web Hosts](https://www.goodwebhosts.com)       | All  | 19        |
-| [GPU Desk](https://gpudesk.in)                       | GPU  | 22        |
-| [GPUs](https://gpus.io)                              | GPU  | ~5        |
-| [GPUVista](https://gpuvista.com)                     | GPU  | 12+       |
-| [GrabGPU](https://grabgpu.com)                       | GPU  | 22        |
-| [HostBilgim](https://hostbilgim.com/en)              | All  | 1380+     |
-| [HostingHub](https://hostinghub.ru/top/vds/desheviy) | VPS  | 10+       |
-| [Infracircle](https://infracircle.dev)               | VDS  | 3388      |
-| [InfraRabbit](https://infrarabbit.com/prices/vps)    | All  | 184       |
-| [Lantern Works](https://thelanternworks.com)         | GPU  | 25        |
-| [LowENDBox](https://lowendbox.com)                   | VPS  | -         |
-| [Neocloud Companies](https://neocloudcompanies.com)  | GPU  | 89        |
-| [NodeRings](https://noderings.com)                   | VPS  | -         |
-| [ServerBudget](https://serverbudget.com)             | VPS  | 3         |
-| [Serverhunter](https://www.serverhunter.com)         | VPS  | 900+      |
-| [serverlist.dev](https://serverlist.dev)             | All  | 44        |
-| [SpotVPS](https://spotvps.com)                       | VPS  | 20        |
-| [StackRates](https://stackrates.ai)                  | VPS  | 103       |
-| [VPSRanker](https://vpsranker.com)                   | VPS  | 41        |
-| [vpsticker](https://vpsticker.com)                   | VPS  | 15        |
+| Name                                                                              | Type | Providers |
+|-----------------------------------------------------------------------------------|------|-----------|
+| [Cheap VPS Finder](https://cheapvpsfinder.com)                                    | VPS  | 4+        |
+| [Cheap VPS List](https://cheapvpslist.com)                                        | VPS  | 4+        |
+| [Cloud GPUs](https://cloud-gpus.com)                                              | GPU  | ~5        |
+| [CloudCompare.dev](https://cloudcompare.dev)                                      | All  | 40+       |
+| [Cloudorado](https://www.cloudorado.com) ⚠️                                       | VPS  | -         |
+| [CompareVPS](https://www.comparevps.com)                                          | VPS  | 4+        |
+| [ComparisonHost](https://www.comparisonhost.com)                                  | All  | 55        |
+| [Compute Comparison](https://computecomparison.com/live-gpu-cloud-compute-prices) | GPU  | 153       |
+| [Dedistock](https://dedistock.com)                                                | VDS  | 41        |
+| [FindHost](https://www.findhost.app)                                              | All  | 218       |
+| [Free LLM API Hub](https://freellmapihub.com)                                     | LLM  | 60+       |
+| [GetDeploying](https://getdeploying.com)                                          | All  | 10+       |
+| [Good Web Hosts](https://www.goodwebhosts.com)                                    | All  | 19        |
+| [GPU Desk](https://gpudesk.in)                                                    | GPU  | 22        |
+| [GPUs](https://gpus.io)                                                           | GPU  | ~5        |
+| [GPUVista](https://gpuvista.com)                                                  | GPU  | 12+       |
+| [GrabGPU](https://grabgpu.com)                                                    | GPU  | 22        |
+| [HostBilgim](https://hostbilgim.com/en)                                           | All  | 1380+     |
+| [HostingHub](https://hostinghub.ru/top/vds/desheviy)                              | VPS  | 10+       |
+| [Infracircle](https://infracircle.dev)                                            | VDS  | 3388      |
+| [InfraRabbit](https://infrarabbit.com/prices/vps)                                 | All  | 184       |
+| [Lantern Works](https://thelanternworks.com)                                      | GPU  | 25        |
+| [LowENDBox](https://lowendbox.com)                                                | VPS  | -         |
+| [Neocloud Companies](https://neocloudcompanies.com)                               | GPU  | 89        |
+| [NodeRings](https://noderings.com)                                                | VPS  | -         |
+| [ServerBudget](https://serverbudget.com)                                          | VPS  | 3         |
+| [Serverhunter](https://www.serverhunter.com)                                      | VPS  | 900+      |
+| [serverlist.dev](https://serverlist.dev)                                          | All  | 44        |
+| [SpotVPS](https://spotvps.com)                                                    | VPS  | 20        |
+| [StackRates](https://stackrates.ai)                                               | VPS  | 103       |
+| [VPSRanker](https://vpsranker.com)                                                | VPS  | 41        |
+| [vpsticker](https://vpsticker.com)                                                | VPS  | 15        |
 
 ---
 
