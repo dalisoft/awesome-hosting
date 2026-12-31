@@ -43,7 +43,8 @@ criteria:
     Coding library, UI component kit, CMS, single blog post or thin SEO listicle, raw model weights,
     managed AI-agent wrapper, game server host, dead site, or non-hosting tool
   extra_rules:
-    - 'VPS, BaaS, Containers, Static, WordPress, Node.js, Databases: flat monthly pricing (no yearly discount) rounded to $/m, public web pricing page (not API), self-serve signup, sorted by price ascending then alphabetically.'
+    - 'VPS, BaaS, Containers, Static, WordPress, Node.js, Databases: flat monthly pricing (no yearly discount) rounded to $/m, public web pricing page (not API), self-serve signup, sorted by price ascending then alphabetically. Pay-as-you-go is only eligible if the service also offers a fixed flat monthly tier for higher limits or quotas.'
+    - 'Primary URL must be the product homepage/landing page (not a docs.* or /docs documentation page).'
     - 'GPU Cloud uses hourly pricing ($/hr); LLM/Inference API (Tokens, Gateways, Proxy services, Routers) uses per-token/PAYG ($/1M tokens) or subscription pricing.'
     - 'Aggregators and Resources: substantial hosting comparison directories, price trackers, and curated resources are valid without their own paid hosting plans (reject thin listicles or AI-generated review blogs; Resources entries keep bare links without descriptions).'
     - 'Category boundaries: BaaS abstracts backend infrastructure (container hosts go to Containers); VPS requires real VPS/VDS (not shared hosting, managed AI-agent wrappers, or game servers).'
