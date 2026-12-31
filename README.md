@@ -126,7 +126,7 @@ List of all Container-as-a-Service platform (likely Docker and Podman containers
 | [Google Run](https://cloud.google.com/run)                            | [Pay-as-you-Go](https://cloud.google.com/run/pricing) (0.4 \$/m req)           | No          | 2M invocations / month |             |
 | [Zenifra](https://www.zenifra.com/en)                                 | [Static](https://www.zenifra.com/en/pricing) (R$ 5.90/m)                       | No          | 1 app 24/7, 512 MB RAM |             |
 | [Deployka](https://deployka.dev)                                      | [Nano](https://deployka.dev/en/pricing) (1.09 \$/m)                            | 30-Day      | No                     |             |
-| [Fly.io Machines](https://fly.io/machines)                            | [shared-cpu-1x](https://fly.io/pricing) (2.19 \$/m)                            | $1 credit   | $5 credit / month      |             |
+| [Fly.io Machines](https://fly.io/machines)                            | [shared-cpu-1x](https://fly.io/pricing) (2.19 \$/m)                            | No          | $5 credit / month      |             |
 | [Northflank](https://northflank.com)                                  | [Pay-as-you-Go](https://northflank.com/pricing) (2.7 \$/m)                     | No          | Developer Sandbox      |             |
 | [Hostim.dev](https://hostim.dev)                                      | [sa-1-1](https://hostim.dev/pricing/) (€ 2.5/m)                                | 5-Day       | No                     |             |
 | [The Vibe Hosting](https://thevibehosting.com)                        | [Pay-as-you-Go](https://thevibehosting.com/pricing) (3.6 \$/m per GB RAM)      | No          | 512 MB 24/7, 1 GB disk |             |
@@ -165,24 +165,24 @@ List of all Lambda(Serverless)-as-a-Service platform <sup>[1](#status)</sup>
 
 List of all Node.js hosting platform <sup>[1](#status)</sup>
 
-| Name                                                | Minimal plan                                                         | Trial     | Free                     | Open Source | Type | Lambda |
-|-----------------------------------------------------|----------------------------------------------------------------------|-----------|--------------------------|-------------|------|--------|
-| [ESN Hosting](https://esnoffical.com)               | [Nano](https://panel.esnoffical.com/plans) (0.5 \$/m)                | No        | No                       |             | All  | No     |
-| [FadeHost](https://fadehost.com/app-hosting)        | [Starter](https://fadehost.com/plans-and-limits) (2 \$/m)            | No        | Yes (1 app, 256 MB)      |             | All  | No     |
-| [Fly.io](https://fly.io)                            | [shared-cpu-1x](https://fly.io/pricing) (2.19 \$/m)                  | $1 credit | $5 credit / month        |             | All  | No     |
-| [Northflank](https://northflank.com)                | [Pay-as-you-Go](https://northflank.com/pricing) (2.7 \$/m)           | No        | Developer Sandbox        |             | All  | No     |
-| [Cyclic](https://www.cyclic.sh) 🛑                  | [Usage Based](https://cyclic.sh/pricing) (3 \$/m)                    | No        | Yes (1 app)              |             | All  | Yes    |
-| [Ownkube](https://ownkube.io)                       | [Personal](https://ownkube.io/pricing) (5 \$/m)                      | No        | No                       |             | All  | No     |
-| [Railway](https://railway.com)                      | [Hobby](https://railway.com/pricing) (5 \$/m)                        | No        | No                       |             | All  | Yes    |
-| [Qoddi](https://qoddi.com)                          | [XS](https://qoddi.com/pricing) (6 \$/m)                             | No        | Static-only              |             | All  | No     |
-| [HostPresto](https://hostpresto.com/nodejs-hosting) | [Node.js starter](https://hostpresto.com/nodejs-hosting) (6.85 \$/m) | No        | No                       |             | All  | No     |
-| [Glitch](https://glitch.com) 🛑                     | [Pro](https://glitch.com/pricing) (8 \$/m)                           | No        | Open-source ideas        |             | All  | ?      |
-| [GearHost](https://www.gearhost.com)                | [Hobby](https://www.gearhost.com/pricing) (10 \$/m)                  | No        | Yes (1 App + 1 Database) |             | All  | No     |
-| [Prisma Compute](https://www.prisma.io/compute)     | [Starter](https://www.prisma.io/pricing) (10 \$/m)                   | No        | Yes (1M req / month)     |             | All  | No     |
-| [Simafri](https://www.simafri.com/en)               | [App Hosting 1](https://www.simafri.com/en/app-hosting) (10 \$/m)    | No        | No                       |             | All  | No     |
-| [StormKit](https://www.stormkit.io)                 | [Starter](https://www.stormkit.io/#pricing) (20 \$/m)                | No        | Yes (1 App)              |             | All  | No     |
-| [upsun](https://upsun.com)                          | [Professional](https://upsun.com/fixed-pricing)                      | ?         | No                       |             | All  | No     |
-| [OpenShift](https://www.openshift.com)              | [Pay-as-you-Go](https://www.openshift.com/products/pricing)          | 30-day    | No                       |             | All  | No     |
+| Name                                                | Minimal plan                                                         | Trial  | Free                     | Open Source | Type | Lambda |
+|-----------------------------------------------------|----------------------------------------------------------------------|--------|--------------------------|-------------|------|--------|
+| [ESN Hosting](https://esnoffical.com)               | [Nano](https://panel.esnoffical.com/plans) (0.5 \$/m)                | No     | No                       |             | All  | No     |
+| [FadeHost](https://fadehost.com/app-hosting)        | [Starter](https://fadehost.com/plans-and-limits) (2 \$/m)            | No     | Yes (1 app, 256 MB)      |             | All  | No     |
+| [Fly.io](https://fly.io)                            | [shared-cpu-1x](https://fly.io/pricing) (2.19 \$/m)                  | No     | $5 credit / month        |             | All  | No     |
+| [Northflank](https://northflank.com)                | [Pay-as-you-Go](https://northflank.com/pricing) (2.7 \$/m)           | No     | Developer Sandbox        |             | All  | No     |
+| [Cyclic](https://www.cyclic.sh) 🛑                  | [Usage Based](https://cyclic.sh/pricing) (3 \$/m)                    | No     | Yes (1 app)              |             | All  | Yes    |
+| [Ownkube](https://ownkube.io)                       | [Personal](https://ownkube.io/pricing) (5 \$/m)                      | No     | No                       |             | All  | No     |
+| [Railway](https://railway.com)                      | [Hobby](https://railway.com/pricing) (5 \$/m)                        | No     | No                       |             | All  | Yes    |
+| [Qoddi](https://qoddi.com)                          | [XS](https://qoddi.com/pricing) (6 \$/m)                             | No     | Static-only              |             | All  | No     |
+| [HostPresto](https://hostpresto.com/nodejs-hosting) | [Node.js starter](https://hostpresto.com/nodejs-hosting) (6.85 \$/m) | No     | No                       |             | All  | No     |
+| [Glitch](https://glitch.com) 🛑                     | [Pro](https://glitch.com/pricing) (8 \$/m)                           | No     | Open-source ideas        |             | All  | ?      |
+| [GearHost](https://www.gearhost.com)                | [Hobby](https://www.gearhost.com/pricing) (10 \$/m)                  | No     | Yes (1 App + 1 Database) |             | All  | No     |
+| [Prisma Compute](https://www.prisma.io/compute)     | [Starter](https://www.prisma.io/pricing) (10 \$/m)                   | No     | Yes (1M req / month)     |             | All  | No     |
+| [Simafri](https://www.simafri.com/en)               | [App Hosting 1](https://www.simafri.com/en/app-hosting) (10 \$/m)    | No     | No                       |             | All  | No     |
+| [StormKit](https://www.stormkit.io)                 | [Starter](https://www.stormkit.io/#pricing) (20 \$/m)                | No     | Yes (1 App)              |             | All  | No     |
+| [upsun](https://upsun.com)                          | [Professional](https://upsun.com/fixed-pricing)                      | ?      | No                       |             | All  | No     |
+| [OpenShift](https://www.openshift.com)              | [Pay-as-you-Go](https://www.openshift.com/products/pricing)          | 30-day | No                       |             | All  | No     |
 
 ---
 
@@ -262,7 +262,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [IONOS](https://ionos.com)                        | [See plans](https://ionos.com/hosting/vps) (2 \$/m)                           | No                 | No                    |                  |
 | [VDSina][vdsina-ref]                              | Standard (2.1 \$/m)                                                           | No                 | No                    |                  |
 | [VScale](https://www.vscale.io)                   | [See pricing](https://vscale.io/cloud/instances/order) (~2.15 \$/m)           | No                 |                       |                  |
-| [fly.io](https://fly.io)                          | [shared-cpu-1x](https://fly.io/pricing) (2.19 \$/m)                           | $1 credit          | $5 credit / month     |                  |
+| [fly.io](https://fly.io)                          | [shared-cpu-1x](https://fly.io/pricing) (2.19 \$/m)                           | No                 | $5 credit / month     |                  |
 | [beget](https://beget.com)                        | [Pricing](https://beget.com/en/vps) (€ 2.09/m)                                |                    |                       |                  |
 | [FirstVDS][firstvds-ref]                          | Прогрев (2.5 \$/m)                                                            | No                 | No                    |                  |
 | [LandVPS](https://landvps.ru)                     | [UFA-1](https://landvps.ru/vps) (2.5 \$/m)                                    | No                 | No                    |                  |
@@ -333,7 +333,7 @@ List of all managed databases <sup>[1](#status)</sup>
 | [Zenifra](https://www.zenifra.com/en)                           | PostgreSQL             | [DB-Starter](https://www.zenifra.com/en/pricing) (R$ 11.90/m)                                    | Yes          | 1GB Storage      |             |
 | [Bot-Hosting.net](https://bot-hosting.net/database-hosting)     | Any                    | [Starter](https://bot-hosting.net/pricing) (2.29 \$/m)                                           | No           | 512Mb Storage    |             |
 | [Filess](https://filess.io)                                     | Any                    | [Basic](https://filess.io/#pricing) (€ 3/m)                                                      | No           | 10Mb Storage     |             |
-| [Fly.io Managed Postgres](https://fly.io/mpg)                   | PostgreSQL             | [Developer](https://fly.io/pricing) (4 \$/m)                                                     | $1 credit    | $5 credit/month  |             |
+| [Fly.io Managed Postgres](https://fly.io/mpg)                   | PostgreSQL             | [Developer](https://fly.io/pricing) (4 \$/m)                                                     | No           | $5 credit/month  |             |
 | [Ownkube](https://ownkube.io)                                   | PostgreSQL             | [DB 0.5](https://ownkube.io/pricing) (4 \$/m)                                                    | $5 credit    | No               |             |
 | [alwaysdata](https://www.alwaysdata.com/en)                     | Any                    | [Plus](https://www.alwaysdata.com/en/offers) (€ 5/m)                                             | No           | Yes              |             |
 | [freedb.tech](https://freedb.tech)                              | MySQL                  | [PRO](https://freedb.tech) (5 \$/m)                                                              | No           | Yes              |             |
