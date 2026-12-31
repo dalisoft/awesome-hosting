@@ -189,41 +189,42 @@ List of all Node.js hosting platform <sup>[1](#status)</sup>
 
 List of all static site hosting platform <sup>[1](#status)</sup>
 
-| Name                                                             | Minimal plan                                             | Trial       | Free      | Open Source       | Type   | Lambda |
-|------------------------------------------------------------------|----------------------------------------------------------|-------------|-----------|-------------------|--------|--------|
-| [BrewPage](https://brewpage.app)                                 | -                                                        | No          | Yes       |                   | Static | No     |
-| [FreeKit](https://freekit.dev)                                   | -                                                        | No          | Yes       |                   | Static | No     |
-| [Github Pages](https://pages.github.com)                         | -                                                        | No          | Yes       |                   | Static | No     |
-| [MyVibe](https://myvibe.so)                                      | -                                                        | No          | Yes       |                   | Static | No     |
-| [Rollout](https://rollout.run)                                   | -                                                        | No          | Yes       |                   | Static | No     |
-| [Sevalla Static Sites](https://sevalla.com/static-site-hosting)  | -                                                        | No          | Yes       |                   | Static | No     |
-| [deed.page](https://deed.page)                                   | [Hobby](https://deed.page/pricing) (3 \$/m)              | No          | Yes       |                   | Static | No     |
-| [Pagehaus](https://pagehaus.app)                                 | [Personal](https://pagehaus.app/pricing) (4 \$/m)        | No          | Yes       |                   | Static | No     |
-| [Livops](https://livops.dev)                                     | [Hobby](https://livops.dev/en/docs/pricing) (4 \$/m)     | No          | Yes       |                   | Static | No     |
-| [DigitalOcean Platform][do-ref]                                  | [Pay-as-you-Go][do-ref] (5 \$/m)                         | $200 credit | Yes       |                   | Static | No     |
-| [Handoff](https://handoff.host)                                  | [Pro](https://handoff.host/#pricing) (5 \$/m)            | No          | Yes       |                   | Static | No     |
-| [harvis.dev](https://harvis.dev)                                 | [Usage-based](https://harvis.dev/pricing) (5 \$/m)       | No          | Yes       |                   | Static | No     |
-| [Reliant](https://reliantlabs.io)                                | [Pay-as-you-Go](https://reliantlabs.io/pricing) (5 \$/m) | No          | 1 site    |                   | Static | No     |
-| [tiiny.host](https://tiiny.host)                                 | [Tiny](https://tiiny.host) (5 \$/m)                      | No          | No        |                   | Static | No     |
-| [droply](https://droply.so)                                      | [Starter](https://droply.so/pricing) (6 \$/m)            | 7 days      | 1 project |                   | Static | No     |
-| [Qoddi](https://qoddi.com)                                       | [XS](https://qoddi.com/pricing) (6 \$/m)                 | No          | 3 apps    |                   | Static | No     |
-| [Stacktree](https://stacktr.ee)                                  | [Pro](https://stacktr.ee/pricing) (8 \$/m)               | No          | Yes       |                   | Static | No     |
-| [PreviewShip](https://previewship.com)                           | [Pro](https://previewship.com/#pricing) (8.10 \$/m)      | 1 day       | Yes       |                   | Static | No     |
-| [Benchlight](https://benchlight.dev)                             | [Own address](https://benchlight.dev/pricing) (9 \$/m)   | 14 days     | Yes       |                   | Static | No     |
-| [Netlify](https://www.netlify.com)                               | [Personal](https://www.netlify.com/pricing) (9 \$/m)     | No          | Yes       | Yes               | Static | Yes    |
-| [FileShare Pro](https://file-share-pro.com)                      | [Pro](https://file-share-pro.com/pricing) (10 \$/m)      | No          | Yes       |                   | Static | No     |
-| [Layero](https://layero.ru)                                      | [Pro](https://layero.ru/pricing) (12.69 \$/m)            | No          | Yes       |                   | Static | No     |
-| [Sherpa](https://www.sherpa.sh)                                  | [Hobby](https://www.sherpa.sh/pricing) (13.99 \$/m)      | No          | Yes       |                   | Static | Yes    |
-| [dAppling Network](https://dappling.network)                     | [Grow](https://www.dappling.network) (20 \$/user/m)      | No          | Yes       |                   | Static | No     |
-| [Vercel](https://vercel.com)                                     | [Pro](https://vercel.com/pricing) (20 \$/m)              | No          | Yes       | Increase resource | Static | Yes    |
-| [appwrite Sites](https://appwrite.io/products/sites)             | [Pro](https://appwrite.io/pricing) (25 \$/m)             | No          | Yes       | Yes               | Static | No     |
-| [Cloudflare Pages](https://pages.cloudflare.com)                 | [Pro](https://pages.cloudflare.com) (25 \$/m)            | No          | Yes       |                   | Static | No     |
-| [Shipvela](https://shipvela.com)                                 | [Pro](https://shipvela.com/#pricing) (29 \$/m)           | No          | Hobby     |                   | Static | No     |
-| [tinacms](https://tina.io)                                       | [Team](https://tina.io/pricing) (29 \$/user/m)           | No          | -         |                   | Static | No     |
-| [ZeroDeploy](https://zerodeploy.dev)                             | [Pro](https://zerodeploy.dev) (29 \$/m)                  | No          | Yes       |                   | Static | No     |
-| [Surge](https://surge.sh)                                        | [Surge Professional](https://surge.sh/pricing) (30 \$/m) | No          | Yes       |                   | Static | No     |
-| [AWS Amplify](https://aws.amazon.com/amplify)                    | [Pay-as-you-Go](https://aws.amazon.com/amplify/pricing)  | No          | Yes (5Gb) |                   | Static | ?      |
-| [Firebase Hosting](https://firebase.google.com/products/hosting) | [Pay-as-you-Go](https://firebase.google.com/pricing)     | No          | Yes       |                   | Static | No     |
+| Name                                                             | Minimal plan                                                 | Trial       | Free      | Open Source       | Type   | Lambda |
+|------------------------------------------------------------------|--------------------------------------------------------------|-------------|-----------|-------------------|--------|--------|
+| [BrewPage](https://brewpage.app)                                 | -                                                            | No          | Yes       |                   | Static | No     |
+| [FreeKit](https://freekit.dev)                                   | -                                                            | No          | Yes       |                   | Static | No     |
+| [Github Pages](https://pages.github.com)                         | -                                                            | No          | Yes       |                   | Static | No     |
+| [MyVibe](https://myvibe.so)                                      | -                                                            | No          | Yes       |                   | Static | No     |
+| [Rollout](https://rollout.run)                                   | -                                                            | No          | Yes       |                   | Static | No     |
+| [Sevalla Static Sites](https://sevalla.com/static-site-hosting)  | -                                                            | No          | Yes       |                   | Static | No     |
+| [PlayNHost](https://playnhost.com)                               | [Static](https://playnhost.com/website-hosting/) (1.49 \$/m) | No          | No        |                   | Static | No     |
+| [deed.page](https://deed.page)                                   | [Hobby](https://deed.page/pricing) (3 \$/m)                  | No          | Yes       |                   | Static | No     |
+| [Pagehaus](https://pagehaus.app)                                 | [Personal](https://pagehaus.app/pricing) (4 \$/m)            | No          | Yes       |                   | Static | No     |
+| [Livops](https://livops.dev)                                     | [Hobby](https://livops.dev/en/docs/pricing) (4 \$/m)         | No          | Yes       |                   | Static | No     |
+| [DigitalOcean Platform][do-ref]                                  | [Pay-as-you-Go][do-ref] (5 \$/m)                             | $200 credit | Yes       |                   | Static | No     |
+| [Handoff](https://handoff.host)                                  | [Pro](https://handoff.host/#pricing) (5 \$/m)                | No          | Yes       |                   | Static | No     |
+| [harvis.dev](https://harvis.dev)                                 | [Usage-based](https://harvis.dev/pricing) (5 \$/m)           | No          | Yes       |                   | Static | No     |
+| [Reliant](https://reliantlabs.io)                                | [Pay-as-you-Go](https://reliantlabs.io/pricing) (5 \$/m)     | No          | 1 site    |                   | Static | No     |
+| [tiiny.host](https://tiiny.host)                                 | [Tiny](https://tiiny.host) (5 \$/m)                          | No          | No        |                   | Static | No     |
+| [droply](https://droply.so)                                      | [Starter](https://droply.so/pricing) (6 \$/m)                | 7 days      | 1 project |                   | Static | No     |
+| [Qoddi](https://qoddi.com)                                       | [XS](https://qoddi.com/pricing) (6 \$/m)                     | No          | 3 apps    |                   | Static | No     |
+| [Stacktree](https://stacktr.ee)                                  | [Pro](https://stacktr.ee/pricing) (8 \$/m)                   | No          | Yes       |                   | Static | No     |
+| [PreviewShip](https://previewship.com)                           | [Pro](https://previewship.com/#pricing) (8.10 \$/m)          | 1 day       | Yes       |                   | Static | No     |
+| [Benchlight](https://benchlight.dev)                             | [Own address](https://benchlight.dev/pricing) (9 \$/m)       | 14 days     | Yes       |                   | Static | No     |
+| [Netlify](https://www.netlify.com)                               | [Personal](https://www.netlify.com/pricing) (9 \$/m)         | No          | Yes       | Yes               | Static | Yes    |
+| [FileShare Pro](https://file-share-pro.com)                      | [Pro](https://file-share-pro.com/pricing) (10 \$/m)          | No          | Yes       |                   | Static | No     |
+| [Layero](https://layero.ru)                                      | [Pro](https://layero.ru/pricing) (12.69 \$/m)                | No          | Yes       |                   | Static | No     |
+| [Sherpa](https://www.sherpa.sh)                                  | [Hobby](https://www.sherpa.sh/pricing) (13.99 \$/m)          | No          | Yes       |                   | Static | Yes    |
+| [dAppling Network](https://dappling.network)                     | [Grow](https://www.dappling.network) (20 \$/user/m)          | No          | Yes       |                   | Static | No     |
+| [Vercel](https://vercel.com)                                     | [Pro](https://vercel.com/pricing) (20 \$/m)                  | No          | Yes       | Increase resource | Static | Yes    |
+| [appwrite Sites](https://appwrite.io/products/sites)             | [Pro](https://appwrite.io/pricing) (25 \$/m)                 | No          | Yes       | Yes               | Static | No     |
+| [Cloudflare Pages](https://pages.cloudflare.com)                 | [Pro](https://pages.cloudflare.com) (25 \$/m)                | No          | Yes       |                   | Static | No     |
+| [Shipvela](https://shipvela.com)                                 | [Pro](https://shipvela.com/#pricing) (29 \$/m)               | No          | Hobby     |                   | Static | No     |
+| [tinacms](https://tina.io)                                       | [Team](https://tina.io/pricing) (29 \$/user/m)               | No          | -         |                   | Static | No     |
+| [ZeroDeploy](https://zerodeploy.dev)                             | [Pro](https://zerodeploy.dev) (29 \$/m)                      | No          | Yes       |                   | Static | No     |
+| [Surge](https://surge.sh)                                        | [Surge Professional](https://surge.sh/pricing) (30 \$/m)     | No          | Yes       |                   | Static | No     |
+| [AWS Amplify](https://aws.amazon.com/amplify)                    | [Pay-as-you-Go](https://aws.amazon.com/amplify/pricing)      | No          | Yes (5Gb) |                   | Static | ?      |
+| [Firebase Hosting](https://firebase.google.com/products/hosting) | [Pay-as-you-Go](https://firebase.google.com/pricing)         | No          | Yes       |                   | Static | No     |
 
 ---
 
