@@ -31,7 +31,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: gh api -X DELETE "repos/$GH_REPO/issues/$PR_NUMBER/labels/rerun-audit"
 
-      - uses: dalisoft/awesome-ci-action@v0.0.33
+      - uses: dalisoft/awesome-ci-action@v0.0.34
         with:
           config_path: .github/awesome-audit.yml
           auto_merge: ${{ vars.UNSAFE_ALLOW_AUTO_MERGE == '1' }}
