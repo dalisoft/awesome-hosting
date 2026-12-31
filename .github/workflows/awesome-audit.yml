@@ -3,7 +3,7 @@ name: Awesome Audit
 on:
   pull_request_target:
     branches: [master]
-    types: [opened, reopened, synchronize, ready_for_review]
+    types: [opened, reopened, synchronize, ready_for_review, labeled]
   workflow_dispatch:
 
 permissions:
@@ -12,15 +12,25 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: awesome-audit-${{ github.event.pull_request.number || github.ref }}
+  group: awesome-audit-${{ github.event.pull_request.number || github.ref }}${{ github.event.action == 'labeled' && github.event.label.name != 'rerun-audit' && '-ignored' || '' }}
   cancel-in-progress: true
 
 jobs:
   audit:
     name: Awesome Audit
+    if: github.event.action != 'labeled' || github.event.label.name == 'rerun-audit'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Remove rerun-audit label
+        if: github.event.action == 'labeled'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: gh api -X DELETE "repos/$GH_REPO/issues/$PR_NUMBER/labels/rerun-audit"
+
       - uses: dalisoft/awesome-ci-action@v0.0.32
         with:
           config_path: .github/awesome-audit.yml
