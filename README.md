@@ -266,7 +266,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 | [RuVDS][ruvds-ref]                                | Start->Start (2.6 \$/m)                                                       | 3-day              | No                    |                  |
 | [U1-Host][u1-host-ref]                            | [DE-PROMO][u1-host-ref] (€ 2.31/m)                                            | No                 | No                    |                  |
 | [aruba Cloud](https://www.cloud.it)               | [STARTER](https://www.cloud.it/vps.aspx) (€ 2.49/m)                           | No                 | No                    |                  |
-| [FREAKHOSTING](https://freakhosting.com)          | [BVPS-1](https://freakhosting.com/budget-vps/) (€ 2.49/m)                     | No                 | No                    |                  |
+| [FREAKHOSTING](https://freakhosting.com/vps/)          | [BVPS-1](https://freakhosting.com/budget-vps/) (€ 2.49/m)                     | No                 | No                    |                  |
 | [HostSailor](https://hostsailor.com)              | [Mini sailor](https://hostsailor.com/vps-hosting/kvm-vps) (3 \$/m)            | No                 | No                    |                  |
 | [InterServer](https://www.interserver.net)        | [1 Slice](https://www.interserver.net/vps) (3 \$/m)                           | No                 | No                    |                  |
 | [ihc][ihc-ref]                                    | ssdVPS:1 (3.23 \$/m)                                                          | 3-day              | No                    |                  |
