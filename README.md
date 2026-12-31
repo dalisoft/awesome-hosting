@@ -197,6 +197,7 @@ List of all static site hosting platform <sup>[1](#status)</sup>
 | [MyVibe](https://myvibe.so)                                      | -                                                        | No          | Yes       |                   | Static | No     |
 | [Rollout](https://rollout.run)                                   | -                                                        | No          | Yes       |                   | Static | No     |
 | [Sevalla Static Sites](https://sevalla.com/static-site-hosting)  | -                                                        | No          | Yes       |                   | Static | No     |
+| [PlayNHost](https://playnhost.com)                               | [Web](https://playnhost.com/website-hosting) (1.49 \$/m) | No          | No        |                   | Static | No     |
 | [deed.page](https://deed.page)                                   | [Hobby](https://deed.page/pricing) (3 \$/m)              | No          | Yes       |                   | Static | No     |
 | [Pagehaus](https://pagehaus.app)                                 | [Personal](https://pagehaus.app/pricing) (4 \$/m)        | No          | Yes       |                   | Static | No     |
 | [Livops](https://livops.dev)                                     | [Hobby](https://livops.dev/en/docs/pricing) (4 \$/m)     | No          | Yes       |                   | Static | No     |
