@@ -77,6 +77,7 @@ List of all Backend-as-a-Service platform <sup>[1](#status)</sup>
 
 | Name                                                                     | Minimal plan                                                  | Trial       | Free              | Open Source | Type    | Lambda |
 |--------------------------------------------------------------------------|---------------------------------------------------------------|-------------|-------------------|-------------|---------|--------|
+| [Fly.io](https://fly.io)                                                 | [Pay-as-you-Go](https://fly.io/pricing) (2.19 \$/m)           | $1 credit   | $5 credit / month |             | Dynamic | No     |
 | [Cloudflare Workers](https://workers.cloudflare.com/product/workers)     | [Pro](https://workers.cloudflare.com/plans) (5 \$/m)          | No          | Yes               |             | Lambda  | Yes    |
 | [DigitalOcean Platform][do-ref]                                          | [Pay-as-you-Go][do-ref] (5 \$/m)                              | $200 credit | Yes               |             | Static  | No     |
 | [ApexWeave](https://apexweave.com)                                       | [Plans](https://apexweave.com/compare) (5 \$/m)               | Yes         | Yes               |             | Dynamic | No     |
