@@ -466,6 +466,7 @@ See [AI Coding Subscriptions](https://github.com/dalisoft/awesome-ai-coding?tab=
 | [ClaudeAPI][proxy-claudeapi-ref]             | [Pricing][proxy-claudeapi-ref] (<= 20% off)   | -     | -           |
 | [B AI](https://b.ai)                         | [Pricing](https://b.ai) (<= unknown)          | -     | -           |
 | [VisionCoder](https://coder.visioncoder.cn)  | -                                             | -     | -           |
+| [Teapot Router](https://teapotrouter.com)      | [Pricing](https://teapotrouter.com/pricing) (pay-as-you-go, $3 min top-up) | -     | -           |
 
 #### Tokens
 
