@@ -407,7 +407,7 @@ List of all GPU renting/hosting providers <sup>[1](#status)</sup>
 | [Modal](https://modal.com)                                  | [Pricing](https://modal.com/pricing) (0.59 \$/h)                       | No          |      |             |
 | [FluidStack](https://fluidstack.io)                         | [Pricing](https://fluidstack.io/pricing) (0.59 \$/h)                   | No          |      |             |
 | [MLGPU](https://mlgpu.ru)                                   | [Pricing](https://mlgpu.ru/#pricing) (0.63 \$/h)                       | 3-day       |      |             |
-| [Meshive](https://meshive.ai/?utm_source=awesome-hosting)   | [Pricing](https://meshive.ai/gpus/rtx-5090) (0.65 \$/h)                | No          |      |             |
+| [Meshive](https://meshive.ai)                               | [Pricing](https://meshive.ai/gpus/rtx-5090) (0.65 \$/h)                | No          |      |             |
 | [Parasail](https://www.saas.parasail.io/i/perskn6ipykbqr9w) | [Pricing](https://www.saas.parasail.io/pricing) (0.65 \$/h)            | $10 credit  |      |             |
 | [Seimaxim](https://seimaxim.com)                            | [Pricing](https://seimaxim.com/dedicated-servers/gpu) (480 \$/m)       | No          |      |             |
 | [beam](https://beam.cloud)                                  | [Pricing](https://www.beam.cloud/pricing) (0.68 \$/h)                  | No          |      |             |
