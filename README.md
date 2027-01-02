@@ -527,6 +527,7 @@ See [AI Coding Subscriptions](https://github.com/dalisoft/awesome-ai-coding?tab=
 | [Outer Labs](https://outerlabs.ai)                           | [Pricing](https://outerlabs.ai/pricing)         | $5 credit | -    |
 | [Requesty][requesty-ai-ref]                                  | [Pricing](https://www.requesty.ai/pricing)      | $6 credit |      |
 | [SayGM](https://saygm.com)                                   | [Pricing](https://saygm.com/models)             | $1 credit | -    |
+| [SuperToken](https://supertoken.id)                          | [Pricing](https://supertoken.id/pricing/)       | -         | -    |
 | [Surplus Intelligence](https://surplusintelligence.ai)       | [Pricing](https://surplusintelligence.ai)       | -         | -    |
 | [TokenRouter](https://www.tokenrouter.com)                   | [Pricing](https://www.tokenrouter.com/models)   | -         | -    |
 | [MartLLM](https://martllm.com)                               | [Pricing](https://martllm.com/docs/pricing)     | -         | -    |
