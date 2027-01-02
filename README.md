@@ -251,6 +251,7 @@ List of all Virtual Private Server <sup>[1](#status)</sup>
 |---------------------------------------------------|-------------------------------------------------------------------------------|--------------------|-----------------------|------------------|
 | [MrVM](https://mrvm.net)                          | [LXC-256](https://mrvm.net/lxc) (€ 0.5/m)                                     | No                 | No                    |                  |
 | [OVHCloud](https://www.ovhcloud.com)              | [Starter](https://www.ovhcloud.com/en/vps) (0.97 \$/m)                        | No                 |                       |                  |
+| [ZAP CLOUD](https://zapcloud.dev)                 | [Micro 1c1g](https://zapcloud.dev/pricing) (0.99 \$/m)                        | No                 | No                    |                  |
 | [4VPS][4vps-ref]                                  | [See pricing][4vps-ref] (1.5 \$/m)                                            | No                 | No                    |                  |
 | [AdminVPS][adminvps-ref]                          | [Lite](https://adminvps.ru/vps/vps_russia.php) (1.8 \$/m)                     | No                 | No                    |                  |
 | [CloudCone][cloudcone-ref]                        | [VPS Plan 1][cloudcone-ref] (1.8 \$/m)                                        | No                 | No                    |                  |
